@@ -1,0 +1,642 @@
+[
+  {
+    "id": "conj_001",
+    "category": "Zıtlık",
+    "sentence": "_____ the rapid expansion of renewable energy, fossil fuels still account for the majority of global electricity.",
+    "options": ["Despite", "Because of", "In addition to", "Provided that"],
+    "correct_index": 0,
+    "explanation_tr": "'Despite' isim öbeği (noun phrase) ile zıtlık kurar ve '-e rağmen' anlamı verir."
+  },
+  {
+    "id": "conj_002",
+    "category": "Zıtlık",
+    "sentence": "_____ ancient astronomers lacked optical telescopes, they predicted solar eclipses with remarkable precision.",
+    "options": ["Although", "Unless", "Therefore", "Furthermore"],
+    "correct_index": 0,
+    "explanation_tr": "'Although' tam bir cümle (S+V) alarak zıtlık bağlacı görevi görür."
+  },
+  {
+    "id": "conj_003",
+    "category": "Zıtlık",
+    "sentence": "Urban populations are growing steadily; _____, many rural towns are experiencing severe demographic decline.",
+    "options": ["in contrast", "consequently", "moreover", "as long as"],
+    "correct_index": 0,
+    "explanation_tr": "'In contrast' iki zıt olguyu noktalı virgül ve virgül arasında karşılaştırır."
+  },
+  {
+    "id": "conj_004",
+    "category": "Zıtlık",
+    "sentence": "_____ some marine mammals migrate thousands of kilometers, others remain within a single coastal bay.",
+    "options": ["Whereas", "Because", "Since", "Provided"],
+    "correct_index": 0,
+    "explanation_tr": "'Whereas' iki özne veya grup arasında doğrudan karşılaştırmalı zıtlık ('oysa') kurar."
+  },
+  {
+    "id": "conj_005",
+    "category": "Zıtlık",
+    "sentence": "The initial clinical trial yielded promising results; _____, larger studies failed to replicate the same effect.",
+    "options": ["however", "thus", "besides", "otherwise"],
+    "correct_index": 0,
+    "explanation_tr": "'However' önceki yargıyla çelişen yeni bir cümleyi bağlar ('ancak, buna karşın')."
+  },
+  {
+    "id": "conj_006",
+    "category": "Zıtlık",
+    "sentence": "_____ its modest budget, the independent laboratory produced several groundbreaking vaccine candidates.",
+    "options": ["In spite of", "Due to", "Owing to", "In case of"],
+    "correct_index": 0,
+    "explanation_tr": "'In spite of' arkasından isim öbeği alarak beklenmedik zıtlık ('-e rağmen') bildirir."
+  },
+  {
+    "id": "conj_007",
+    "category": "Zıtlık",
+    "sentence": "_____ the algorithm is highly accurate on clean data, its performance drops sharply when inputs are noisy.",
+    "options": ["Even though", "As a result of", "In order that", "Provided that"],
+    "correct_index": 0,
+    "explanation_tr": "'Even though' güçlü bir zıtlık vurgusuyla tam cümle bağlar ('olmasına rağmen')."
+  },
+  {
+    "id": "conj_008",
+    "category": "Zıtlık",
+    "sentence": "The treaty was signed by forty nations; _____, enforcement mechanisms remained largely voluntary.",
+    "options": ["nevertheless", "hence", "additionally", "because"],
+    "correct_index": 0,
+    "explanation_tr": "'Nevertheless' önceki olumlu adıma rağmen süren olumsuz durumu ('yine de') aktarır."
+  },
+  {
+    "id": "conj_009",
+    "category": "Zıtlık",
+    "sentence": "_____ the severe drought lasted for three consecutive years, the ancient reservoir never completely dried up.",
+    "options": ["Though", "Owing to", "Unless", "Moreover"],
+    "correct_index": 0,
+    "explanation_tr": "'Though' cümle başında 'Although' ile aynı şekilde tam cümle alarak zıtlık kurar."
+  },
+  {
+    "id": "conj_010",
+    "category": "Zıtlık",
+    "sentence": "Electric vehicles emit no tailpipe exhaust; _____, battery production still requires energy-intensive mining.",
+    "options": ["nonetheless", "therefore", "furthermore", "provided that"],
+    "correct_index": 0,
+    "explanation_tr": "'Nonetheless' önceki olumlu özelliğe karşın süren kısıtı ('buna rağmen / yine de') belirtir."
+  },
+  {
+    "id": "conj_011",
+    "category": "Zıtlık",
+    "sentence": "_____ their geographical proximity, the two island nations developed completely distinct legal traditions.",
+    "options": ["Regardless of", "Because of", "Thanks to", "In addition to"],
+    "correct_index": 0,
+    "explanation_tr": "'Regardless of' isim öbeği ile '-e bakılmaksızın / -e rağmen' anlamında zıtlık kurar."
+  },
+  {
+    "id": "conj_012",
+    "category": "Zıtlık",
+    "sentence": "_____ tropical forests receive abundant rainfall year-round, desert biomes may go years without measurable rain.",
+    "options": ["While", "Because", "Unless", "Hence"],
+    "correct_index": 0,
+    "explanation_tr": "'While' burada zaman değil, iki zıt olguyu kıyaslayan ('-iken / oysa') bağlaçtır."
+  },
+  {
+    "id": "conj_013",
+    "category": "Zıtlık",
+    "sentence": "_____ I admire the architect's bold aesthetic vision, I doubt the glass facade is practical in this climate.",
+    "options": ["Much as", "Owing to", "In case", "Consequently"],
+    "correct_index": 0,
+    "explanation_tr": "'Much as' cümle başında 'her ne kadar ... -sa da' anlamıyla güçlü bir zıtlık kurar."
+  },
+  {
+    "id": "conj_014",
+    "category": "Zıtlık",
+    "sentence": "Nuclear power generates low-carbon electricity; _____, safe disposal of radioactive waste remains unresolved.",
+    "options": ["on the other hand", "as a result", "in addition", "for this reason"],
+    "correct_index": 0,
+    "explanation_tr": "'On the other hand' bir konunun karşıt/olumsuz yönünü ('öte yandan') sunar."
+  },
+  {
+    "id": "conj_015",
+    "category": "Zıtlık",
+    "sentence": "_____ popular belief, bats are not blind and actually possess well-developed night vision.",
+    "options": ["Contrary to", "Due to", "As well as", "In case of"],
+    "correct_index": 0,
+    "explanation_tr": "'Contrary to' isim öbeği ile yaygın kanının aksini ('-nın aksine') ifade eder."
+  },
+  {
+    "id": "conj_016",
+    "category": "Zıtlık",
+    "sentence": "The expedition encountered sub-zero temperatures and blizzards; _____, the team completed every geological survey.",
+    "options": ["yet", "thus", "moreover", "since"],
+    "correct_index": 0,
+    "explanation_tr": "'Yet' önceki zorluğa rağmen elde edilen başarıyı ('buna rağmen / yine de') bağlar."
+  },
+  {
+    "id": "conj_017",
+    "category": "Zıtlık",
+    "sentence": "_____ its tiny size, the hummingbird has the highest metabolic rate of any warm-blooded vertebrate.",
+    "options": ["Notwithstanding", "Because of", "Thanks to", "Along with"],
+    "correct_index": 0,
+    "explanation_tr": "'Notwithstanding' akademik İngilizcede 'Despite' yerine geçen resmi zıtlık edatıdır."
+  },
+  {
+    "id": "conj_018",
+    "category": "Zıtlık",
+    "sentence": "_____ the medication relieves chronic pain effectively, it can cause severe gastrointestinal irritation.",
+    "options": ["Albeit", "Even though", "Due to", "In addition to"],
+    "correct_index": 1,
+    "explanation_tr": "Tam cümle (S+V) geldiği için 'Even though' gerekir; 'Albeit' tam cümle almaz."
+  },
+  {
+    "id": "conj_019",
+    "category": "Zıtlık",
+    "sentence": "The archaeological site was remarkably well preserved, _____ partially submerged beneath coastal silt.",
+    "options": ["albeit", "whereas", "because", "therefore"],
+    "correct_index": 0,
+    "explanation_tr": "'Albeit' tam cümle olmadan sıfat/zarf/ortaç öbeği ile '-sa da / her ne kadar' zıtlığı kurar."
+  },
+  {
+    "id": "conj_020",
+    "category": "Zıtlık",
+    "sentence": "_____ classical physics describes macroscopic motion accurately, it fails to explain subatomic behavior.",
+    "options": ["Although", "Despite", "Owing to", "Provided that"],
+    "correct_index": 0,
+    "explanation_tr": "İki tam cümle arasında zıtlık kurulduğu için 'Although' doğru bağlaçtır."
+  },
+  {
+    "id": "conj_021",
+    "category": "Sebep-Sonuç",
+    "sentence": "Flight schedules were heavily disrupted _____ the dense volcanic ash cloud drifting across Northern Europe.",
+    "options": ["owing to", "although", "whereas", "unless"],
+    "correct_index": 0,
+    "explanation_tr": "'Owing to' arkasından isim öbeği alarak neden bildirir ('-den dolayı')."
+  },
+  {
+    "id": "conj_022",
+    "category": "Sebep-Sonuç",
+    "sentence": "Groundwater reserves were overexploited for decades; _____, several agricultural valleys now face severe land subsidence.",
+    "options": ["consequently", "nonetheless", "even if", "meanwhile"],
+    "correct_index": 0,
+    "explanation_tr": "'Consequently' önceki cümlenin doğrudan sonucunu ('sonuç olarak') sunar."
+  },
+  {
+    "id": "conj_023",
+    "category": "Sebep-Sonuç",
+    "sentence": "_____ the bridge had suffered structural fatigue, municipal authorities immediately closed it to heavy trucks.",
+    "options": ["Since", "Despite", "Unless", "Even though"],
+    "correct_index": 0,
+    "explanation_tr": "'Since' burada neden bildiren ('-dığı için') bağlaç olarak tam cümle alır."
+  },
+  {
+    "id": "conj_024",
+    "category": "Sebep-Sonuç",
+    "sentence": "The coastal reef lost much of its biodiversity _____ rising sea surface temperatures and ocean acidification.",
+    "options": ["as a result of", "in spite of", "as long as", "in addition to"],
+    "correct_index": 0,
+    "explanation_tr": "'As a result of' isim öbeğiyle sebep ilişkisi ('-nın sonucu olarak') kurar."
+  },
+  {
+    "id": "conj_025",
+    "category": "Sebep-Sonuç",
+    "sentence": "The vaccine requires ultra-cold storage; _____, distributing it to remote villages posed major logistical challenges.",
+    "options": ["therefore", "however", "whereas", "moreover"],
+    "correct_index": 0,
+    "explanation_tr": "'Therefore' mantıksal bir sonuç cümlesini ('bu nedenle') bağlar."
+  },
+  {
+    "id": "conj_026",
+    "category": "Sebep-Sonuç",
+    "sentence": "Solar panel manufacturing costs plummeted; _____, utility-scale solar farms became competitive with coal plants.",
+    "options": ["hence", "yet", "unless", "although"],
+    "correct_index": 0,
+    "explanation_tr": "'Hence' akademik İngilizcede 'bundan dolayı / bu yüzden' anlamında sonuç bağlacıdır."
+  },
+  {
+    "id": "conj_027",
+    "category": "Sebep-Sonuç",
+    "sentence": "_____ prolonged drought devastated grain harvests, regional food prices climbed steeply within months.",
+    "options": ["Because", "Despite", "Whereas", "Provided that"],
+    "correct_index": 0,
+    "explanation_tr": "'Because' arkasından özne ve yüklem alarak doğrudan sebep bildirir."
+  },
+  {
+    "id": "conj_028",
+    "category": "Sebep-Sonuç",
+    "sentence": "Many migratory birds altered their nesting dates _____ unusually mild spring weather.",
+    "options": ["due to", "even though", "in case", "besides"],
+    "correct_index": 0,
+    "explanation_tr": "'Due to' isim öbeğiyle neden-sonuç ilişkisi ('-e bağlı olarak / -den dolayı') kurar."
+  },
+  {
+    "id": "conj_029",
+    "category": "Sebep-Sonuç",
+    "sentence": "_____ advances in neonatal intensive care, premature infant survival rates have risen dramatically.",
+    "options": ["Thanks to", "In spite of", "Unless", "Whereas"],
+    "correct_index": 0,
+    "explanation_tr": "'Thanks to' olumlu bir sonucun nedenini ('sayesinde') isim öbeği ile bağlar."
+  },
+  {
+    "id": "conj_030",
+    "category": "Sebep-Sonuç",
+    "sentence": "The laboratory's findings contradicted the original hypothesis; _____, the team redesigned the entire experiment.",
+    "options": ["accordingly", "nevertheless", "otherwise", "in contrast"],
+    "correct_index": 0,
+    "explanation_tr": "'Accordingly' önceki duruma uygun olarak atılan sonuç adımını ('buna göre / dolayısıyla') bildirir."
+  },
+  {
+    "id": "conj_031",
+    "category": "Sebep-Sonuç",
+    "sentence": "_____ the manuscript was written in an undeciphered script, historians could not verify its authorship.",
+    "options": ["As", "Despite", "Unless", "Even if"],
+    "correct_index": 0,
+    "explanation_tr": "'As' cümle başında tam cümle alarak '-dığı için' anlamında sebep bildirir."
+  },
+  {
+    "id": "conj_032",
+    "category": "Sebep-Sonuç",
+    "sentence": "The river was heavily polluted with industrial runoff; _____, municipal wells had to be shut down.",
+    "options": ["thus", "however", "besides", "nonetheless"],
+    "correct_index": 0,
+    "explanation_tr": "'Thus' önceki nedenin doğurduğu kesin sonucu ('böylece / bu yüzden') bağlar."
+  },
+  {
+    "id": "conj_033",
+    "category": "Sebep-Sonuç",
+    "sentence": "_____ the sudden drop in atmospheric pressure, sailors quickly secured all loose equipment on deck.",
+    "options": ["On account of", "In spite of", "As well as", "Provided that"],
+    "correct_index": 0,
+    "explanation_tr": "'On account of' resmi YDS metinlerinde 'Because of' anlamında neden edatıdır."
+  },
+  {
+    "id": "conj_034",
+    "category": "Sebep-Sonuç",
+    "sentence": "_____ the project had already exhausted its annual funding, no additional staff could be hired.",
+    "options": ["Now that", "Although", "Unless", "Whereas"],
+    "correct_index": 0,
+    "explanation_tr": "'Now that' yeni ortaya çıkan bir gerçeği sebep olarak ('mademki / artık ... -dığına göre') bağlar."
+  },
+  {
+    "id": "conj_035",
+    "category": "Sebep-Sonuç",
+    "sentence": "Deforestation accelerated hillside erosion; _____, mudslides buried several highland roads during the monsoon.",
+    "options": ["as a consequence", "on the contrary", "in addition", "even so"],
+    "correct_index": 0,
+    "explanation_tr": "'As a consequence' önceki olayın doğrudan sonucunu ('sonuç olarak') aktarır."
+  },
+  {
+    "id": "conj_036",
+    "category": "Sebep-Sonuç",
+    "sentence": "_____ the sheer volume of astronomical data, researchers now rely on machine learning to classify galaxies.",
+    "options": ["Given", "Although", "Unless", "However"],
+    "correct_index": 0,
+    "explanation_tr": "'Given' isim öbeği önünde '-i göz önüne alındığında / -den dolayı' anlamı taşır."
+  },
+  {
+    "id": "conj_037",
+    "category": "Sebep-Sonuç",
+    "sentence": "_____ deep-sea hydrothermal vents release mineral-rich fluids, unique chemosynthetic ecosystems thrive without sunlight.",
+    "options": ["Because", "In spite of", "Unless", "Otherwise"],
+    "correct_index": 0,
+    "explanation_tr": "Sebep bildiren tam yan cümle 'Because' ile ana cümleye bağlanır."
+  },
+  {
+    "id": "conj_038",
+    "category": "Sebep-Sonuç",
+    "sentence": "The ancient harbor gradually silted up; _____, maritime commerce shifted to a deeper bay further south.",
+    "options": ["for this reason", "nevertheless", "moreover", "whereas"],
+    "correct_index": 0,
+    "explanation_tr": "'For this reason' açık bir neden-sonuç köprüsü ('bu sebeple') kurar."
+  },
+  {
+    "id": "conj_039",
+    "category": "Sebep-Sonuç",
+    "sentence": "Several endangered amphibians declined sharply _____ a lethal fungal pathogen spreading across wetlands.",
+    "options": ["because of", "although", "even if", "in contrast to"],
+    "correct_index": 0,
+    "explanation_tr": "'Because of' isim öbeği alarak doğrudan sebep ('-den dolayı') ifade eder."
+  },
+  {
+    "id": "conj_040",
+    "category": "Sebep-Sonuç",
+    "sentence": "_____ the patient's immune system was severely weakened, even a mild viral infection became life-threatening.",
+    "options": ["Seeing that", "Despite", "Unless", "Whereas"],
+    "correct_index": 0,
+    "explanation_tr": "'Seeing that' bilinen bir olguyu sebep olarak ('-dığına göre / -dığı için') bağlar."
+  },
+  {
+    "id": "conj_041",
+    "category": "Koşul",
+    "sentence": "Global emissions will not stabilize _____ major economies accelerate their transition to clean power.",
+    "options": ["unless", "therefore", "moreover", "despite"],
+    "correct_index": 0,
+    "explanation_tr": "'Unless' olumsuz koşul ('-medikçe / -madıkça') bildirir ve ardından olumlu yapı alır."
+  },
+  {
+    "id": "conj_042",
+    "category": "Koşul",
+    "sentence": "The grant committee will approve the research proposal _____ the team submits a detailed ethics review.",
+    "options": ["provided that", "whereas", "consequently", "in spite of"],
+    "correct_index": 0,
+    "explanation_tr": "'Provided that' zorunlu bir ön koşul ('-ması şartıyla') ifade eder."
+  },
+  {
+    "id": "conj_043",
+    "category": "Koşul",
+    "sentence": "Antibiotics remain effective _____ patients complete the full prescribed course without interruption.",
+    "options": ["as long as", "even though", "due to", "furthermore"],
+    "correct_index": 0,
+    "explanation_tr": "'As long as' süregelen bir koşulu ('-dığı sürece') belirtir."
+  },
+  {
+    "id": "conj_044",
+    "category": "Koşul",
+    "sentence": "Hospitals maintain backup diesel generators _____ a severe storm knocks out the municipal power grid.",
+    "options": ["in case", "although", "therefore", "moreover"],
+    "correct_index": 0,
+    "explanation_tr": "'In case' olası bir duruma karşı alınan önlemi ('-ması durumunda / diye') bildirir."
+  },
+  {
+    "id": "conj_045",
+    "category": "Koşul",
+    "sentence": "_____ an asteroid impacts a populated basin, early deflection missions could prevent catastrophic casualties.",
+    "options": ["Should", "Despite", "Because of", "Moreover"],
+    "correct_index": 0,
+    "explanation_tr": "Devrik Type-1 koşul yapısında 'Should + S + V1', 'If ... should' anlamı taşır."
+  },
+  {
+    "id": "conj_046",
+    "category": "Koşul",
+    "sentence": "The irrigation system must be repaired before May; _____, the entire orchard crop will be lost.",
+    "options": ["otherwise", "furthermore", "nevertheless", "since"],
+    "correct_index": 0,
+    "explanation_tr": "'Otherwise' belirtilen şart yerine getirilmezse doğacak sonucu ('aksi takdirde') bildirir."
+  },
+  {
+    "id": "conj_047",
+    "category": "Koşul",
+    "sentence": "_____ strict conservation quotas are enforced immediately, the endangered sturgeon could recover within a decade.",
+    "options": ["On condition that", "In spite of", "Consequently", "Whereas"],
+    "correct_index": 0,
+    "explanation_tr": "'On condition that' resmi ve akademik metinlerde kesin şart ('-ması koşuluyla') bildirir."
+  },
+  {
+    "id": "conj_048",
+    "category": "Koşul",
+    "sentence": "_____ the volcanic eruption had occurred a century earlier, modern aviation would not have been disrupted.",
+    "options": ["Had", "Should", "Despite", "Unless"],
+    "correct_index": 0,
+    "explanation_tr": "Devrik Type-3 koşul cümlesinde 'Had + S + V3', 'If ... had V3' anlamı verir."
+  },
+  {
+    "id": "conj_049",
+    "category": "Koşul",
+    "sentence": "_____ sea levels to rise by two meters, dozens of low-lying Pacific islands would become uninhabitable.",
+    "options": ["Were", "Had", "Because", "Although"],
+    "correct_index": 0,
+    "explanation_tr": "Devrik Type-2 koşul yapısında 'Were + S + to V1' hayali/olasılıklı bir koşul kurar."
+  },
+  {
+    "id": "conj_050",
+    "category": "Koşul",
+    "sentence": "Emergency shelters remain stocked with clean water and blankets _____ an unexpected winter flood.",
+    "options": ["in case of", "because of", "although", "provided that"],
+    "correct_index": 0,
+    "explanation_tr": "'In case of' isim öbeği alarak olası acil durum önlemini ('-ması halinde') bildirir."
+  },
+  {
+    "id": "conj_051",
+    "category": "Koşul",
+    "sentence": "The scholarship can be renewed for a second year _____ the recipient maintains a high grade average.",
+    "options": ["only if", "even though", "due to", "moreover"],
+    "correct_index": 0,
+    "explanation_tr": "'Only if' tek ve zorunlu koşulu ('ancak ... olursa') vurgular."
+  },
+  {
+    "id": "conj_052",
+    "category": "Koşul",
+    "sentence": "_____ global warming is halted tomorrow, glaciers will continue to melt for decades due to thermal inertia.",
+    "options": ["Even if", "As long as", "Because", "Therefore"],
+    "correct_index": 0,
+    "explanation_tr": "'Even if' koşul gerçekleşse bile sonucun değişmeyeceğini ('-sa bile') ifade eder."
+  },
+  {
+    "id": "conj_053",
+    "category": "Koşul",
+    "sentence": "The satellite can remain in orbit for fifteen years _____ its solar arrays avoid micrometeoroid damage.",
+    "options": ["so long as", "in spite of", "consequently", "furthermore"],
+    "correct_index": 0,
+    "explanation_tr": "'So long as' 'As long as' ile aynı şekilde süregelen koşul ('-dığı sürece') bildirir."
+  },
+  {
+    "id": "conj_054",
+    "category": "Koşul",
+    "sentence": "_____ no further technical glitches arise, the deep-space probe will launch early next Tuesday.",
+    "options": ["Assuming that", "Despite", "Therefore", "Whereas"],
+    "correct_index": 0,
+    "explanation_tr": "'Assuming that' bir varsayım üzerine kurulu koşulu ('-dığını varsayarsak') belirtir."
+  },
+  {
+    "id": "conj_055",
+    "category": "Koşul",
+    "sentence": "_____ an earthquake, residents should immediately move away from windows and take cover under sturdy tables.",
+    "options": ["In the event of", "In addition to", "Because of", "Despite"],
+    "correct_index": 0,
+    "explanation_tr": "'In the event of' resmi metinlerde isim öbeğiyle '-ması durumunda' koşulu kurar."
+  },
+  {
+    "id": "conj_056",
+    "category": "Koşul",
+    "sentence": "The archive will grant access to the rare letters _____ scholars agree not to photograph the fragile pages.",
+    "options": ["providing that", "whereas", "however", "owing to"],
+    "correct_index": 0,
+    "explanation_tr": "'Providing that' 'Provided that' ile eş anlamlı olarak '-ması şartıyla' koşulu sunar."
+  },
+  {
+    "id": "conj_057",
+    "category": "Koşul",
+    "sentence": "_____ the rapid intervention of coastal rescue teams, the stranded whales would not have survived.",
+    "options": ["But for", "Because of", "In addition to", "Although"],
+    "correct_index": 0,
+    "explanation_tr": "'But for' isim öbeği ile 'olmasaydı' anlamında olumsuz koşul ('Without') kurar."
+  },
+  {
+    "id": "conj_058",
+    "category": "Koşul",
+    "sentence": "_____ you were offered funding to study any extinct ecosystem, which geological era would you choose?",
+    "options": ["Supposing", "Despite", "Therefore", "Whereas"],
+    "correct_index": 0,
+    "explanation_tr": "'Supposing' varsayımsal bir koşul sorusu başlatır ('diyelim ki / farz edelim ki')."
+  },
+  {
+    "id": "conj_059",
+    "category": "Koşul",
+    "sentence": "Strict biosecurity protocols must be followed; _____, invasive pests could devastate local citrus groves.",
+    "options": ["or else", "moreover", "nevertheless", "hence"],
+    "correct_index": 0,
+    "explanation_tr": "'Or else' 'Otherwise' gibi uyarı ve olumsuz sonuç koşulu ('yoksa / aksi halde') bildirir."
+  },
+  {
+    "id": "conj_060",
+    "category": "Koşul",
+    "sentence": "The therapy yields lasting remission _____ patients adhere closely to the follow-up rehabilitation schedule.",
+    "options": ["if", "despite", "therefore", "besides"],
+    "correct_index": 0,
+    "explanation_tr": "'If' temel koşul bağlacı olarak şart cümlesini ana cümleye bağlar."
+  },
+  {
+    "id": "conj_061",
+    "category": "Ekleme",
+    "sentence": "Urban parks reduce ambient summer temperatures; _____, they significantly improve residents' mental well-being.",
+    "options": ["furthermore", "however", "unless", "otherwise"],
+    "correct_index": 0,
+    "explanation_tr": "'Furthermore' önceki fikri destekleyen ek bir argüman ('ayrıca, dahası') ekler."
+  },
+  {
+    "id": "conj_062",
+    "category": "Ekleme",
+    "sentence": "_____ lowering blood pressure, regular brisk walking strengthens bone density in older adults.",
+    "options": ["In addition to", "Despite", "Owing to", "Provided that"],
+    "correct_index": 0,
+    "explanation_tr": "'In addition to' isim veya V-ing öbeği alarak ekleme ('-nın yanı sıra') yapar."
+  },
+  {
+    "id": "conj_063",
+    "category": "Ekleme",
+    "sentence": "The new battery chemistry charges twice as fast; _____, it eliminates the need for scarce cobalt.",
+    "options": ["moreover", "nonetheless", "whereas", "unless"],
+    "correct_index": 0,
+    "explanation_tr": "'Moreover' aynı doğrultuda güçlendirici ikinci bir bilgi ('üstelik, bunun yanı sıra') sunar."
+  },
+  {
+    "id": "conj_064",
+    "category": "Ekleme",
+    "sentence": "_____ its architectural significance, the ancient theater serves as a vital cultural venue for modern festivals.",
+    "options": ["Besides", "Although", "Unless", "Therefore"],
+    "correct_index": 0,
+    "explanation_tr": "'Besides' edat olarak isim öbeğinin önüne gelip '-nın dışında, -nın yanı sıra' anlamı katar."
+  },
+  {
+    "id": "conj_065",
+    "category": "Ekleme",
+    "sentence": "High-speed rail cuts intercity travel time dramatically _____ reducing regional aviation emissions.",
+    "options": ["as well as", "even though", "in case of", "due to"],
+    "correct_index": 0,
+    "explanation_tr": "'As well as' paralel yapıları (burada V-ing) birleştirerek '-nın yanı sıra' eklemesi yapar."
+  },
+  {
+    "id": "conj_066",
+    "category": "Ekleme",
+    "sentence": "The study examined sleep duration; _____, researchers tracked hormone levels throughout the night.",
+    "options": ["additionally", "nevertheless", "otherwise", "unless"],
+    "correct_index": 0,
+    "explanation_tr": "'Additionally' yapılan işleme paralel yeni bir veri veya adım ('ek olarak') ekler."
+  },
+  {
+    "id": "conj_067",
+    "category": "Ekleme",
+    "sentence": "The new curriculum emphasizes critical reading _____ promoting collaborative laboratory experiments.",
+    "options": ["along with", "in spite of", "provided that", "consequently"],
+    "correct_index": 0,
+    "explanation_tr": "'Along with' birlikte gerçekleşen iki unsuru ('ile birlikte / yanı sıra') bağlar."
+  },
+  {
+    "id": "conj_068",
+    "category": "Ekleme",
+    "sentence": "_____ serving as a major trade artery, the Danube River provides drinking water for millions of Europeans.",
+    "options": ["Apart from", "Because of", "Despite", "Unless"],
+    "correct_index": 0,
+    "explanation_tr": "'Apart from' burada 'Besides' anlamında ekleme ('-nın yanı sıra') yapar."
+  },
+  {
+    "id": "conj_069",
+    "category": "Ekleme",
+    "sentence": "The new telescope captures sharper infrared images; _____, it can analyze the chemical composition of exoplanet atmospheres.",
+    "options": ["in addition", "however", "otherwise", "in contrast"],
+    "correct_index": 0,
+    "explanation_tr": "'In addition' noktalı virgül sonrası tam cümleye ek özellik ('buna ek olarak') bağlar."
+  },
+  {
+    "id": "conj_070",
+    "category": "Ekleme",
+    "sentence": "The vaccine proved safe in adults; _____, it demonstrated strong efficacy in pediatric clinical trials.",
+    "options": ["what is more", "on the contrary", "unless", "otherwise"],
+    "correct_index": 0,
+    "explanation_tr": "'What is more' önceki olumlu bulguyu pekiştiren ('dahası / üstelik') ekleme bağlacıdır."
+  },
+  {
+    "id": "conj_071",
+    "category": "Ekleme",
+    "sentence": "_____ bilingualism enhances executive attention, it may also delay the onset of cognitive decline.",
+    "options": ["Not only does", "Neither does", "Despite", "Unless"],
+    "correct_index": 0,
+    "explanation_tr": "'Not only ... (but) also' yapısı cümle başında devrik yardımcı fiil ('Not only does') ile ekleme yapar."
+  },
+  {
+    "id": "conj_072",
+    "category": "Ekleme",
+    "sentence": "Coastal mangroves filter agricultural pollutants _____ shielding shorelines from destructive hurricane surges.",
+    "options": ["in addition to", "owing to", "in spite of", "unless"],
+    "correct_index": 0,
+    "explanation_tr": "'In addition to + V-ing' ikinci bir ek faydayı ('-nın yanı sıra') bağlar."
+  },
+  {
+    "id": "conj_073",
+    "category": "Ekleme",
+    "sentence": "The expedition collected ice cores from Antarctica; _____, the team mapped subglacial lakes using radar.",
+    "options": ["likewise", "however", "otherwise", "unless"],
+    "correct_index": 0,
+    "explanation_tr": "'Likewise' benzer doğrultuda yapılan ek bir bilimsel çalışmayı ('aynı şekilde') bağlar."
+  },
+  {
+    "id": "conj_074",
+    "category": "Ekleme",
+    "sentence": "_____ soil salinity, farmers in the delta must contend with increasingly unpredictable seasonal rainfall.",
+    "options": ["Aside from", "Due to", "Because", "Provided that"],
+    "correct_index": 0,
+    "explanation_tr": "'Aside from' isim öbeği alarak mevcut soruna ek bir zorluk ('-nın yanı sıra') ekler."
+  },
+  {
+    "id": "conj_075",
+    "category": "Ekleme",
+    "sentence": "The software streamlines medical billing; _____, it flags potential drug interactions in real time.",
+    "options": ["also", "yet", "unless", "whereas"],
+    "correct_index": 0,
+    "explanation_tr": "'Also' önceki işlevin yanına ikinci bir özelliği ('ayrıca') ekler."
+  },
+  {
+    "id": "conj_076",
+    "category": "Ekleme",
+    "sentence": "The museum's restoration preserved _____ the original marble reliefs _____ the faint ancient pigments.",
+    "options": ["both / and", "neither / nor", "either / or", "whether / or"],
+    "correct_index": 0,
+    "explanation_tr": "'Both ... and' iki öğenin her ikisinin de korunduğunu ('hem ... hem de') belirtir."
+  },
+  {
+    "id": "conj_077",
+    "category": "Ekleme",
+    "sentence": "Deep-rooted cover crops prevent topsoil erosion; _____, they enrich depleted fields with natural nitrogen.",
+    "options": ["furthermore", "nonetheless", "in contrast", "otherwise"],
+    "correct_index": 0,
+    "explanation_tr": "'Furthermore' tarımsal yararı güçlendiren ikinci bir ek avantaj ('üstelik') sunar."
+  },
+  {
+    "id": "conj_078",
+    "category": "Ekleme",
+    "sentence": "_____ conducting laboratory simulations, engineers tested the bridge cables under real wind-tunnel gusts.",
+    "options": ["Besides", "Although", "Due to", "Unless"],
+    "correct_index": 0,
+    "explanation_tr": "'Besides + V-ing' ilk yönteme ek olarak yapılan ikinci adımı ('-nın yanı sıra') bağlar."
+  },
+  {
+    "id": "conj_079",
+    "category": "Ekleme",
+    "sentence": "Geothermal plants operate continuously regardless of weather; _____, their land footprint is remarkably small.",
+    "options": ["moreover", "however", "consequently", "otherwise"],
+    "correct_index": 0,
+    "explanation_tr": "'Moreover' önceki olumlu niteliğe paralel yeni bir üstünlük ('ayrıca') ekler."
+  },
+  {
+    "id": "conj_080",
+    "category": "Ekleme",
+    "sentence": "The treaty covers marine fisheries _____ protecting migratory seabirds across international waters.",
+    "options": ["as well as", "in spite of", "because of", "provided that"],
+    "correct_index": 0,
+    "explanation_tr": "'As well as' anlaşmanın kapsadığı ikinci koruma alanını ('-nın yanı sıra') ekler."
+  }
+]

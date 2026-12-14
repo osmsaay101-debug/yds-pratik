@@ -1,0 +1,802 @@
+[
+  {
+    "id": "bas_001",
+    "word": "ACHIEVE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "başarmak, elde etmek",
+    "answer_tr": "BAŞARMAK",
+    "synonyms": ["accomplish", "attain", "reach"],
+    "example_sentence": "Students can _____ high scores through consistent daily practice."
+  },
+  {
+    "id": "bas_002",
+    "word": "ADAPT",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "uyarlamak, uyum sağlamak",
+    "answer_tr": "UYARLAMAK",
+    "synonyms": ["adjust", "modify", "acclimate"],
+    "example_sentence": "Desert plants must _____ to extreme temperatures and scarce water."
+  },
+  {
+    "id": "bas_003",
+    "word": "AFFECT",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "etkilemek",
+    "answer_tr": "ETKİLEMEK",
+    "synonyms": ["influence", "impact", "alter"],
+    "example_sentence": "Prolonged sleep deprivation can negatively _____ cognitive performance."
+  },
+  {
+    "id": "bas_004",
+    "word": "ALTER",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "değiştirmek, başkalaştırmak",
+    "answer_tr": "DEĞİŞTİRMEK",
+    "synonyms": ["change", "modify", "revise"],
+    "example_sentence": "Climate shifts continue to _____ the migration patterns of seabirds."
+  },
+  {
+    "id": "bas_005",
+    "word": "ANALYZE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "çözümlemek, analiz etmek",
+    "answer_tr": "ÇÖZÜMLEMEK",
+    "synonyms": ["examine", "evaluate", "inspect"],
+    "example_sentence": "Researchers need to _____ the survey data before publishing conclusions."
+  },
+  {
+    "id": "bas_006",
+    "word": "ANNUAL",
+    "level": "basic",
+    "pos": "adjective",
+    "meaning_tr": "yıllık, her yıl yapılan",
+    "answer_tr": "YILLIK",
+    "synonyms": ["yearly", "recurring", "periodic"],
+    "example_sentence": "The organization releases an _____ report on global literacy rates."
+  },
+  {
+    "id": "bas_007",
+    "word": "APPROACH",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "yaklaşım, yöntem",
+    "answer_tr": "YAKLAŞIM",
+    "synonyms": ["method", "strategy", "technique"],
+    "example_sentence": "A multidisciplinary _____ is necessary to solve urban traffic congestion."
+  },
+  {
+    "id": "bas_008",
+    "word": "ASSESS",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "ölçmek, değerlendirmek",
+    "answer_tr": "ÖLÇMEK",
+    "synonyms": ["evaluate", "appraise", "estimate"],
+    "example_sentence": "Engineers were dispatched to _____ the structural damage after the quake."
+  },
+  {
+    "id": "bas_009",
+    "word": "ASSUME",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "varsaymak, üstlenmek",
+    "answer_tr": "VARSAYMAK",
+    "synonyms": ["presume", "suppose", "undertake"],
+    "example_sentence": "Scientists should never _____ causation based solely on correlation."
+  },
+  {
+    "id": "bas_010",
+    "word": "BENEFIT",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "fayda, yarar",
+    "answer_tr": "FAYDA",
+    "synonyms": ["advantage", "gain", "profit"],
+    "example_sentence": "Regular physical exercise offers a clear _____ for cardiovascular health."
+  },
+  {
+    "id": "bas_011",
+    "word": "CAUSE",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "sebep, neden",
+    "answer_tr": "SEBEP",
+    "synonyms": ["reason", "source", "origin"],
+    "example_sentence": "Excessive greenhouse emissions are the primary _____ of global warming."
+  },
+  {
+    "id": "bas_012",
+    "word": "CLAIM",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "iddia, sav",
+    "answer_tr": "İDDİA",
+    "synonyms": ["assertion", "statement", "allegation"],
+    "example_sentence": "Several historians questioned the _____ that the route opened earlier."
+  },
+  {
+    "id": "bas_013",
+    "word": "CONCLUDE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "bitirmek, sonuca varmak",
+    "answer_tr": "BİTİRMEK",
+    "synonyms": ["infer", "deduce", "finalize"],
+    "example_sentence": "From the laboratory trials, we can _____ that the vaccine is safe."
+  },
+  {
+    "id": "bas_014",
+    "word": "CONFLICT",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "çatışma, anlaşmazlık",
+    "answer_tr": "ÇATIŞMA",
+    "synonyms": ["dispute", "clash", "struggle"],
+    "example_sentence": "Water scarcity may trigger regional _____ in arid parts of the world."
+  },
+  {
+    "id": "bas_015",
+    "word": "CONSUME",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "tüketmek, harcamak",
+    "answer_tr": "TÜKETMEK",
+    "synonyms": ["use", "deplete", "expend"],
+    "example_sentence": "Modern data centers _____ vast amounts of electrical power every day."
+  },
+  {
+    "id": "bas_016",
+    "word": "CREATE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "yaratmak, oluşturmak",
+    "answer_tr": "YARATMAK",
+    "synonyms": ["generate", "produce", "establish"],
+    "example_sentence": "Renewable energy projects can _____ thousands of skilled technical jobs."
+  },
+  {
+    "id": "bas_017",
+    "word": "CRUCIAL",
+    "level": "basic",
+    "pos": "adjective",
+    "meaning_tr": "hayati, çok önemli",
+    "answer_tr": "HAYATİ",
+    "synonyms": ["vital", "essential", "critical"],
+    "example_sentence": "Early diagnosis plays a _____ role in improving cancer survival rates."
+  },
+  {
+    "id": "bas_018",
+    "word": "DATA",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "veri, bilgi",
+    "answer_tr": "VERİ",
+    "synonyms": ["information", "figures", "statistics"],
+    "example_sentence": "The satellite transmits meteorological _____ to ground stations hourly."
+  },
+  {
+    "id": "bas_019",
+    "word": "DEBATE",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "tartışma, münazara",
+    "answer_tr": "TARTIŞMA",
+    "synonyms": ["discussion", "argument", "controversy"],
+    "example_sentence": "The ethical limits of gene editing sparked a fierce public _____."
+  },
+  {
+    "id": "bas_020",
+    "word": "DECLINE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "azalmak, reddetmek",
+    "answer_tr": "AZALMAK",
+    "synonyms": ["decrease", "drop", "refuse"],
+    "example_sentence": "Bee populations continue to _____ due to habitat loss and pesticides."
+  },
+  {
+    "id": "bas_021",
+    "word": "DEFINE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "tanımlamak, belirlemek",
+    "answer_tr": "TANIMLAMAK",
+    "synonyms": ["describe", "specify", "clarify"],
+    "example_sentence": "The treaty attempts to _____ the legal boundaries of international waters."
+  },
+  {
+    "id": "bas_022",
+    "word": "DEMAND",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "talep, istek",
+    "answer_tr": "TALEP",
+    "synonyms": ["request", "need", "requirement"],
+    "example_sentence": "Global _____ for lithium batteries has surged over the past decade."
+  },
+  {
+    "id": "bas_023",
+    "word": "DERIVE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "türetmek, elde etmek",
+    "answer_tr": "TÜRETMEK",
+    "synonyms": ["obtain", "extract", "stem"],
+    "example_sentence": "Many English scientific terms _____ directly from classical Latin roots."
+  },
+  {
+    "id": "bas_024",
+    "word": "ENABLE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "sağlamak, olanak tanımak",
+    "answer_tr": "SAĞLAMAK",
+    "synonyms": ["allow", "permit", "empower"],
+    "example_sentence": "High-speed fiber networks _____ seamless remote collaboration across continents."
+  },
+  {
+    "id": "bas_025",
+    "word": "ENSURE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "garantilemek, sağlamak",
+    "answer_tr": "GARANTİ",
+    "synonyms": ["guarantee", "secure", "confirm"],
+    "example_sentence": "Strict quality checks are applied to _____ the safety of drinking water."
+  },
+  {
+    "id": "bas_026",
+    "word": "EVIDENCE",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "kanıt, delil",
+    "answer_tr": "KANIT",
+    "synonyms": ["proof", "indication", "sign"],
+    "example_sentence": "Archaeologists uncovered compelling _____ of an ancient irrigation network."
+  },
+  {
+    "id": "bas_027",
+    "word": "EXPAND",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "genişlemek, büyütmek",
+    "answer_tr": "GENİŞLEMEK",
+    "synonyms": ["enlarge", "broaden", "extend"],
+    "example_sentence": "The university plans to _____ its engineering faculty next autumn."
+  },
+  {
+    "id": "bas_028",
+    "word": "FACTOR",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "etken, unsur",
+    "answer_tr": "ETKEN",
+    "synonyms": ["element", "component", "aspect"],
+    "example_sentence": "Soil acidity is a key _____ determining which crops can flourish."
+  },
+  {
+    "id": "bas_029",
+    "word": "IMPACT",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "etki, darbe",
+    "answer_tr": "ETKİ",
+    "synonyms": ["effect", "influence", "consequence"],
+    "example_sentence": "Plastic pollution has a devastating _____ on marine ecosystems."
+  },
+  {
+    "id": "bas_030",
+    "word": "METHOD",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "yöntem, metot",
+    "answer_tr": "YÖNTEM",
+    "synonyms": ["technique", "procedure", "way"],
+    "example_sentence": "The team developed a faster _____ for detecting heavy metals in soil."
+  },
+  {
+    "id": "bas_031",
+    "word": "OCCUR",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "oluşmak, meydana gelmek",
+    "answer_tr": "OLUŞMAK",
+    "synonyms": ["happen", "arise", "emerge"],
+    "example_sentence": "Volcanic eruptions frequently _____ along tectonic plate boundaries."
+  },
+  {
+    "id": "bas_032",
+    "word": "REDUCE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "azaltmak, düşürmek",
+    "answer_tr": "AZALTMAK",
+    "synonyms": ["decrease", "lower", "cut"],
+    "example_sentence": "Public transit investments help _____ urban carbon emissions significantly."
+  },
+  {
+    "id": "bas_033",
+    "word": "AVOID",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "kaçınmak, uzak durmak",
+    "answer_tr": "KAÇINMAK",
+    "synonyms": ["evade", "shun", "prevent"],
+    "example_sentence": "Patients with hypertension should _____ excessive sodium intake."
+  },
+  {
+    "id": "bas_034",
+    "word": "PREVENT",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "önlemek, engellemek",
+    "answer_tr": "ÖNLEMEK",
+    "synonyms": ["stop", "hinder", "avert"],
+    "example_sentence": "Early vaccination campaigns can _____ seasonal flu outbreaks."
+  },
+  {
+    "id": "bas_035",
+    "word": "MAINTAIN",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "sürdürmek, korumak",
+    "answer_tr": "SÜRDÜRMEK",
+    "synonyms": ["preserve", "sustain", "keep"],
+    "example_sentence": "Bridges require regular inspection to _____ structural safety."
+  },
+  {
+    "id": "bas_036",
+    "word": "REVEAL",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "açıklamak, ortaya çıkarmak",
+    "answer_tr": "AÇIKLAMAK",
+    "synonyms": ["disclose", "uncover", "expose"],
+    "example_sentence": "Deep ice cores _____ atmospheric conditions from millennia ago."
+  },
+  {
+    "id": "bas_037",
+    "word": "REQUIRE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "gerektirmek, ihtiyaç duymak",
+    "answer_tr": "GEREKTİRMEK",
+    "synonyms": ["need", "demand", "necessitate"],
+    "example_sentence": "Complex surgical tools _____ strict sterilization before every use."
+  },
+  {
+    "id": "bas_038",
+    "word": "INCREASE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "artırmak, çoğaltmak",
+    "answer_tr": "ARTIRMAK",
+    "synonyms": ["raise", "boost", "expand"],
+    "example_sentence": "Better insulation can significantly _____ a home's energy efficiency."
+  },
+  {
+    "id": "bas_039",
+    "word": "PROVIDE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "sunmak, temin etmek",
+    "answer_tr": "SUNMAK",
+    "synonyms": ["supply", "offer", "furnish"],
+    "example_sentence": "Wetlands _____ vital breeding habitats for migratory waterfowl."
+  },
+  {
+    "id": "bas_040",
+    "word": "OBSERVE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "gözlemlemek, izlemek",
+    "answer_tr": "GÖZLEMLEMEK",
+    "synonyms": ["watch", "monitor", "notice"],
+    "example_sentence": "Astronomers use infrared telescopes to _____ distant star nurseries."
+  },
+  {
+    "id": "bas_041",
+    "word": "COMPARE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "kıyaslamak, karşılaştırmak",
+    "answer_tr": "KIYASLAMAK",
+    "synonyms": ["contrast", "weigh", "match"],
+    "example_sentence": "The study aims to _____ recovery rates across two treatment protocols."
+  },
+  {
+    "id": "bas_042",
+    "word": "PREDICT",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "öngörmek, tahmin etmek",
+    "answer_tr": "ÖNGÖRMEK",
+    "synonyms": ["forecast", "anticipate", "foresee"],
+    "example_sentence": "Seismologists still cannot _____ the exact timing of earthquakes."
+  },
+  {
+    "id": "bas_043",
+    "word": "PROTECT",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "korumak, muhafaza etmek",
+    "answer_tr": "KORUMAK",
+    "synonyms": ["guard", "shield", "safeguard"],
+    "example_sentence": "Marine sanctuaries help _____ endangered sea turtles from trawlers."
+  },
+  {
+    "id": "bas_044",
+    "word": "SUPPORT",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "desteklemek, arka çıkmak",
+    "answer_tr": "DESTEKLEMEK",
+    "synonyms": ["back", "assist", "endorse"],
+    "example_sentence": "New archaeological findings _____ the theory of early maritime trade."
+  },
+  {
+    "id": "bas_045",
+    "word": "PRODUCE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "üretmek, meydana getirmek",
+    "answer_tr": "ÜRETMEK",
+    "synonyms": ["generate", "manufacture", "yield"],
+    "example_sentence": "Wind turbines _____ clean electricity without burning fossil fuels."
+  },
+  {
+    "id": "bas_046",
+    "word": "REMOVE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "kaldırmak, çıkarmak",
+    "answer_tr": "KALDIRMAK",
+    "synonyms": ["eliminate", "extract", "delete"],
+    "example_sentence": "Activated carbon filters _____ chlorine and organic odors from water."
+  },
+  {
+    "id": "bas_047",
+    "word": "IMPROVE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "iyileştirmek, geliştirmek",
+    "answer_tr": "GELİŞTİRMEK",
+    "synonyms": ["enhance", "upgrade", "refine"],
+    "example_sentence": "Targeted tutoring programs _____ literacy outcomes in primary schools."
+  },
+  {
+    "id": "bas_048",
+    "word": "MEASURE",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "önlem, ölçü",
+    "answer_tr": "ÖNLEM",
+    "synonyms": ["step", "precaution", "metric"],
+    "example_sentence": "Authorities introduced a temporary _____ to curb urban air pollution."
+  },
+  {
+    "id": "bas_049",
+    "word": "RESULT",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "sonuç, netice",
+    "answer_tr": "SONUÇ",
+    "synonyms": ["outcome", "consequence", "effect"],
+    "example_sentence": "The clinical trial produced an encouraging _____ within six months."
+  },
+  {
+    "id": "bas_050",
+    "word": "SOURCE",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "kaynak, köken",
+    "answer_tr": "KAYNAK",
+    "synonyms": ["origin", "root", "supply"],
+    "example_sentence": "Geothermal energy offers a reliable _____ of heating in volcanic zones."
+  },
+  {
+    "id": "bas_051",
+    "word": "REGION",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "bölge, yöre",
+    "answer_tr": "BÖLGE",
+    "synonyms": ["area", "zone", "district"],
+    "example_sentence": "Olive cultivation thrives across the coastal _____ of the Aegean."
+  },
+  {
+    "id": "bas_052",
+    "word": "PERIOD",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "dönem, süreç",
+    "answer_tr": "DÖNEM",
+    "synonyms": ["era", "phase", "span"],
+    "example_sentence": "The Bronze Age marked a transformative _____ in human metallurgy."
+  },
+  {
+    "id": "bas_053",
+    "word": "PROCESS",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "süreç, işlem",
+    "answer_tr": "SÜREÇ",
+    "synonyms": ["procedure", "course", "operation"],
+    "example_sentence": "Photosynthesis is the biological _____ by which plants convert sunlight."
+  },
+  {
+    "id": "bas_054",
+    "word": "THEORY",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "kuram, teori",
+    "answer_tr": "KURAM",
+    "synonyms": ["hypothesis", "model", "concept"],
+    "example_sentence": "Plate tectonics became the unifying _____ of modern geology."
+  },
+  {
+    "id": "bas_055",
+    "word": "GLOBAL",
+    "level": "basic",
+    "pos": "adjective",
+    "meaning_tr": "küresel, dünya çapında",
+    "answer_tr": "KÜRESEL",
+    "synonyms": ["worldwide", "international", "planetary"],
+    "example_sentence": "Climate change is a _____ challenge requiring coordinated treaties."
+  },
+  {
+    "id": "bas_056",
+    "word": "SEVERE",
+    "level": "basic",
+    "pos": "adjective",
+    "meaning_tr": "şiddetli, ciddi, ağır",
+    "answer_tr": "ŞİDDETLİ",
+    "synonyms": ["harsh", "intense", "acute"],
+    "example_sentence": "A _____ drought reduced grain harvests across southern provinces."
+  },
+  {
+    "id": "bas_057",
+    "word": "RAPID",
+    "level": "basic",
+    "pos": "adjective",
+    "meaning_tr": "hızlı, süratli",
+    "answer_tr": "HIZLI",
+    "synonyms": ["fast", "swift", "brisk"],
+    "example_sentence": "Urban centers experienced _____ population growth during industrialization."
+  },
+  {
+    "id": "bas_058",
+    "word": "COMMON",
+    "level": "basic",
+    "pos": "adjective",
+    "meaning_tr": "ortak, yaygın",
+    "answer_tr": "ORTAK",
+    "synonyms": ["shared", "frequent", "ordinary"],
+    "example_sentence": "All mammals share several _____ anatomical characteristics."
+  },
+  {
+    "id": "bas_059",
+    "word": "MAJOR",
+    "level": "basic",
+    "pos": "adjective",
+    "meaning_tr": "başlıca, büyük, ana",
+    "answer_tr": "BAŞLICA",
+    "synonyms": ["main", "primary", "chief"],
+    "example_sentence": "Air quality remains a _____ public health concern in megacities."
+  },
+  {
+    "id": "bas_060",
+    "word": "VITAL",
+    "level": "basic",
+    "pos": "adjective",
+    "meaning_tr": "yaşamsal, çok önemli",
+    "answer_tr": "YAŞAMSAL",
+    "synonyms": ["essential", "crucial", "indispensable"],
+    "example_sentence": "Clean drinking water is _____ for preventing waterborne illnesses."
+  },
+  {
+    "id": "bas_061",
+    "word": "ACCEPT",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "kabul etmek, benimsemek",
+    "answer_tr": "BENİMSEMEK",
+    "synonyms": ["adopt", "embrace", "approve"],
+    "example_sentence": "Medical journals only _____ manuscripts that pass peer review."
+  },
+  {
+    "id": "bas_062",
+    "word": "ALLOW",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "izin vermek, olanak tanımak",
+    "answer_tr": "İZİNVERMEK",
+    "synonyms": ["permit", "enable", "let"],
+    "example_sentence": "Digital archives _____ scholars worldwide to inspect fragile manuscripts."
+  },
+  {
+    "id": "bas_063",
+    "word": "APPLY",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "uygulamak, başvurmak",
+    "answer_tr": "UYGULAMAK",
+    "synonyms": ["implement", "utilize", "use"],
+    "example_sentence": "Engineers _____ aerodynamic principles when designing high-speed trains."
+  },
+  {
+    "id": "bas_064",
+    "word": "ARGUE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "tartışmak, ileri sürmek",
+    "answer_tr": "TARTIŞMAK",
+    "synonyms": ["contend", "assert", "debate"],
+    "example_sentence": "Critics _____ that subsidies should prioritize clean public transport."
+  },
+  {
+    "id": "bas_065",
+    "word": "BALANCE",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "denge, muvazene",
+    "answer_tr": "DENGE",
+    "synonyms": ["equilibrium", "stability", "harmony"],
+    "example_sentence": "Predators play an essential role in preserving ecological _____."
+  },
+  {
+    "id": "bas_066",
+    "word": "BEHAVIOR",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "davranış, tutum",
+    "answer_tr": "DAVRANIŞ",
+    "synonyms": ["conduct", "action", "manner"],
+    "example_sentence": "Biologists studied the social _____ of dolphins in coastal bays."
+  },
+  {
+    "id": "bas_067",
+    "word": "CLIMATE",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "iklim, hava koşulu",
+    "answer_tr": "İKLİM",
+    "synonyms": ["weather", "atmosphere", "environment"],
+    "example_sentence": "Mediterranean _____ is characterized by dry summers and mild winters."
+  },
+  {
+    "id": "bas_068",
+    "word": "COMPLEX",
+    "level": "basic",
+    "pos": "adjective",
+    "meaning_tr": "karmaşık, girift",
+    "answer_tr": "KARMAŞIK",
+    "synonyms": ["intricate", "complicated", "elaborate"],
+    "example_sentence": "The human brain is the most _____ biological network known."
+  },
+  {
+    "id": "bas_069",
+    "word": "CONCEPT",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "kavram, düşünce",
+    "answer_tr": "KAVRAM",
+    "synonyms": ["idea", "notion", "principle"],
+    "example_sentence": "The _____ of sustainable development gained momentum in the 1980s."
+  },
+  {
+    "id": "bas_070",
+    "word": "CONFIRM",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "onaylamak, doğrulamak",
+    "answer_tr": "ONAYLAMAK",
+    "synonyms": ["verify", "validate", "prove"],
+    "example_sentence": "Blood tests are used to _____ the presence of specific antibodies."
+  },
+  {
+    "id": "bas_071",
+    "word": "CONTAIN",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "içermek, barındırmak",
+    "answer_tr": "İÇERMEK",
+    "synonyms": ["include", "hold", "comprise"],
+    "example_sentence": "Citrus fruits _____ high concentrations of vitamin C and fiber."
+  },
+  {
+    "id": "bas_072",
+    "word": "CULTURE",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "kültür, uygarlık",
+    "answer_tr": "KÜLTÜR",
+    "synonyms": ["civilization", "heritage", "tradition"],
+    "example_sentence": "Trade routes facilitated the exchange of art, science, and _____."
+  },
+  {
+    "id": "bas_073",
+    "word": "DECADE",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "onyıl, on yıllık süre",
+    "answer_tr": "ONYIL",
+    "synonyms": ["ten years", "period", "era"],
+    "example_sentence": "Battery costs have fallen by over eighty percent in the past _____."
+  },
+  {
+    "id": "bas_074",
+    "word": "DEPEND",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "bağlı olmak, dayanmak",
+    "answer_tr": "GÜVENMEK",
+    "synonyms": ["rely", "count", "hinge"],
+    "example_sentence": "Coastal economies heavily _____ on healthy marine fish stocks."
+  },
+  {
+    "id": "bas_075",
+    "word": "DETECT",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "saptamak, tespit etmek",
+    "answer_tr": "SAPTAMAK",
+    "synonyms": ["identify", "spot", "discover"],
+    "example_sentence": "Early warning sensors can _____ seismic waves seconds before shaking."
+  },
+  {
+    "id": "bas_076",
+    "word": "DEVELOP",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "gelişmek, geliştirmek",
+    "answer_tr": "GELİŞMEK",
+    "synonyms": ["grow", "advance", "build"],
+    "example_sentence": "Chemists aim to _____ biodegradable packaging from seaweed."
+  },
+  {
+    "id": "bas_077",
+    "word": "DISEASE",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "hastalık, rahatsızlık",
+    "answer_tr": "HASTALIK",
+    "synonyms": ["illness", "ailment", "disorder"],
+    "example_sentence": "Improved sanitation drastically reduced the spread of infectious _____."
+  },
+  {
+    "id": "bas_078",
+    "word": "EFFORT",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "çaba, gayret",
+    "answer_tr": "ÇABA",
+    "synonyms": ["attempt", "endeavor", "exertion"],
+    "example_sentence": "Restoring wetlands requires a coordinated international _____."
+  },
+  {
+    "id": "bas_079",
+    "word": "GROWTH",
+    "level": "basic",
+    "pos": "noun",
+    "meaning_tr": "büyüme, artış",
+    "answer_tr": "BÜYÜME",
+    "synonyms": ["expansion", "rise", "increase"],
+    "example_sentence": "Steady economic _____ depends on investment in education and research."
+  },
+  {
+    "id": "bas_080",
+    "word": "SURVIVE",
+    "level": "basic",
+    "pos": "verb",
+    "meaning_tr": "yaşamak, hayatta kalmak",
+    "answer_tr": "YAŞAMAK",
+    "synonyms": ["endure", "live", "persist"],
+    "example_sentence": "Arctic foxes grow thick white coats to _____ harsh winter storms."
+  }
+]

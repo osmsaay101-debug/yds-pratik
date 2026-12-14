@@ -1,0 +1,12 @@
+{
+  "name": "YDS Pratik",
+  "short_name": "YDS Pratik",
+  "description": "YDS adayları için çevrimdışı çengel bulmaca, bağlaç, çeviri ve kelime bilgi kartı uygulaması.",
+  "start_url": "/yds-pratik/",
+  "scope": "/yds-pratik/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F9FA",
+  "theme_color": "#1E3A8A",
+  "lang": "tr"
+}

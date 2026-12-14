@@ -1,0 +1,752 @@
+[
+  {
+    "id": "trans_en_001",
+    "direction": "en_to_tr",
+    "topic": "Bilim & Tıp",
+    "source": "Although genetic factors play a significant role in heart disease, lifestyle choices remain the primary determinant of long-term cardiovascular health.",
+    "options": [
+      "Genetik faktörler kalp hastalığında önemli bir rol oynasa da, yaşam tarzı seçimleri uzun vadeli kalp-damar sağlığının başlıca belirleyicisi olmaya devam etmektedir.",
+      "Genetik faktörler kalp hastalığında önemli bir rol oynadığı için, yaşam tarzı seçimleri uzun vadeli kalp-damar sağlığını belirleyen tek unsurdur.",
+      "Yaşam tarzı seçimleri uzun vadeli kalp-damar sağlığını belirlemesine rağmen, genetik faktörler kalp hastalığında önemsiz bir rol oynamaktadır.",
+      "Genetik faktörler kalp hastalığında belirleyici rol oynadığında, yaşam tarzı seçimleri uzun vadeli kalp-damar sağlığını etkilemeye devam eder."
+    ],
+    "correct_index": 0,
+    "key_structure": "Although (-sa da) · remain (olmaya devam etmektedir) · primary determinant (başlıca belirleyici)",
+    "explanation_tr": "'Although' zıtlık (-sa da) verir; 'oynadığı için' (sebep) ve 'oynadığında' (zaman) şıkları anında elenir."
+  },
+  {
+    "id": "trans_en_002",
+    "direction": "en_to_tr",
+    "topic": "Çevre & İklim",
+    "source": "Unless global carbon emissions are curbed sharply within this decade, coastal ecosystems will face irreversible damage from rising sea levels.",
+    "options": [
+      "Küresel karbon emisyonları bu on yıl içinde keskin biçimde dizginlenmedikçe, kıyı ekosistemleri yükselen deniz seviyelerinden kaynaklanan geri döndürülemez hasarla karşılaşacaktır.",
+      "Küresel karbon emisyonları bu on yıl içinde keskin biçimde azaltıldığı sürece, kıyı ekosistemleri yükselen deniz seviyelerinden hasar görmeyecektir.",
+      "Küresel karbon emisyonları bu on yıl içinde hızla düştüğü için, kıyı ekosistemleri yükselen deniz seviyelerinin yol açtığı hasardan kurtulacaktır.",
+      "Küresel karbon emisyonları bu on yıl içinde keskin biçimde kısıtlansa bile, kıyı ekosistemleri yükselen deniz seviyelerinden geri döndürülemez hasar görecektir."
+    ],
+    "correct_index": 0,
+    "key_structure": "Unless (-medikçe) · are curbed (edilgen: dizginlenmedikçe) · irreversible (geri döndürülemez)",
+    "explanation_tr": "'Unless' olumsuz koşul ('-medikçe') bildirir; 'azaltıldığı sürece' (as long as) ve 'kısıtlansa bile' (even if) elenir."
+  },
+  {
+    "id": "trans_en_003",
+    "direction": "en_to_tr",
+    "topic": "Tarih & Toplum",
+    "source": "The invention of the printing press not only lowered the cost of books but also accelerated the spread of scientific ideas across Europe.",
+    "options": [
+      "Matbaanın icadı yalnızca kitapların maliyetini düşürmekle kalmadı, aynı zamanda bilimsel fikirlerin Avrupa genelinde yayılmasını da hızlandırdı.",
+      "Matbaanın icadı kitapların maliyetini düşürdüğü kadar, bilimsel fikirlerin Avrupa'da yayılmasını da engelledi.",
+      "Matbaanın icadı kitapların maliyetini düşürmüş olsaydı, bilimsel fikirlerin Avrupa genelinde yayılması daha hızlı olurdu.",
+      "Matbaanın icadı kitapların maliyetini düşürmekten ziyade, bilimsel fikirlerin Avrupa genelinde yayılmasını hızlandırdı."
+    ],
+    "correct_index": 0,
+    "key_structure": "not only ... but also (yalnızca ... kalmadı, aynı zamanda ... da)",
+    "explanation_tr": "'Not only ... but also' kalıbı 'yalnızca ... değil, aynı zamanda ...' karşılığını gerektirir; 'düşürmekten ziyade' (rather than) elenir."
+  },
+  {
+    "id": "trans_en_004",
+    "direction": "en_to_tr",
+    "topic": "Bilim & Tıp",
+    "source": "Recent clinical trials have demonstrated that regular sleep patterns significantly enhance memory consolidation in older adults.",
+    "options": [
+      "Son klinik deneyler, düzenli uyku alışkanlıklarının ileri yaştaki yetişkinlerde bellek pekişmesini önemli ölçüde geliştirdiğini göstermiştir.",
+      "Son klinik deneylerde, ileri yaştaki yetişkinlerin düzenli uyku sayesinde bellek sorunlarını tamamen çözdüğü kanıtlandı.",
+      "Düzenli uyku alışkanlıkları ileri yaştaki yetişkinlerde bellek pekişmesini geliştirdiği için son klinik deneyler yapılmıştır.",
+      "Son klinik deneyler, düzenli uyku alışkanlıklarının yalnızca genç yetişkinlerde değil yaşlılarda da belleği koruyabileceğini öne sürmektedir."
+    ],
+    "correct_index": 0,
+    "key_structure": "have demonstrated that (-dığını göstermiştir) · enhance (geliştirmek)",
+    "explanation_tr": "'Have demonstrated' → 'göstermiştir'; 'tamamen çözdüğü', 'öne sürmektedir' ve 'yapılmıştır' anlam kayması içerir."
+  },
+  {
+    "id": "trans_en_005",
+    "direction": "en_to_tr",
+    "topic": "Teknoloji",
+    "source": "While artificial intelligence can process vast datasets in seconds, it still lacks the contextual judgment inherent to human clinicians.",
+    "options": [
+      "Yapay zeka devasa veri setlerini saniyeler içinde işleyebilse de, insan klinisyenlerin doğasında bulunan bağlamsal muhakemeden hâlâ yoksundur.",
+      "Yapay zeka devasa veri setlerini saniyeler içinde işlediği için, insan klinisyenlerin bağlamsal muhakemesine artık ihtiyaç duymamaktadır.",
+      "Yapay zeka devasa veri setlerini saniyeler içinde işlerken, insan klinisyenler bağlamsal muhakeme becerilerini kaybetmektedir.",
+      "İnsan klinisyenlerin doğasında bulunan bağlamsal muhakemeye sahip olan yapay zeka, devasa veri setlerini saniyeler içinde işleyebilir."
+    ],
+    "correct_index": 0,
+    "key_structure": "While (-sa da / oysa) · lacks (yoksundur) · inherent to (doğasında bulunan)",
+    "explanation_tr": "'While' burada zıtlık kurar ve 'lacks' ('yoksundur') ana yüklemdir; sebep veya sahip olma anlamı veren şıklar elenir."
+  },
+  {
+    "id": "trans_en_006",
+    "direction": "en_to_tr",
+    "topic": "Tarih & Toplum",
+    "source": "Archaeologists uncovered an irrigation network that had enabled ancient desert communities to sustain agriculture for centuries.",
+    "options": [
+      "Arkeologlar, kadim çöl topluluklarının yüzyıllar boyunca tarımı sürdürmesine olanak tanımış bir sulama ağı ortaya çıkardı.",
+      "Arkeologlar, kadim çöl topluluklarının yüzyıllar boyunca tarım yapmasını engelleyen bir sulama ağı keşfetti.",
+      "Kadim çöl topluluklarının yüzyıllar boyunca tarımı sürdürmesini sağlayan sulama ağı, arkeologlar tarafından yeniden inşa edildi.",
+      "Arkeologlar, kadim çöl toplulukları yüzyıllar boyunca tarım yapabildiği için bir sulama ağı buldu."
+    ],
+    "correct_index": 0,
+    "key_structure": "uncovered (ortaya çıkardı) · that had enabled (olanak tanımış)",
+    "explanation_tr": "'Uncovered' (ortaya çıkardı) ve 'had enabled' (olanak tanımış) uyumu yalnızca A şıkkında tamdır; 'yeniden inşa edildi' ve 'engelleyen' elenir."
+  },
+  {
+    "id": "trans_en_007",
+    "direction": "en_to_tr",
+    "topic": "Çevre & İklim",
+    "source": "Due to prolonged overfishing, several predatory marine species have declined to levels that threaten the stability of ocean food webs.",
+    "options": [
+      "Uzun süreli aşırı avlanma nedeniyle, çeşitli yırtıcı deniz türleri okyanus besin ağlarının istikrarını tehdit eden seviyelere gerilemiştir.",
+      "Uzun süreli aşırı avlanmaya rağmen, çeşitli yırtıcı deniz türleri okyanus besin ağlarının istikrarını korumayı başarmıştır.",
+      "Okyanus besin ağlarının istikrarı tehdit altında olduğundan, çeşitli yırtıcı deniz türleri aşırı avlanmaya maruz kalmıştır.",
+      "Uzun süreli aşırı avlanma, yalnızca birkaç yırtıcı deniz türünün değil tüm okyanus besin ağlarının tamamen yok olmasına yol açmıştır."
+    ],
+    "correct_index": 0,
+    "key_structure": "Due to (nedeniyle) · have declined (gerilemiştir) · threaten (tehdit eden)",
+    "explanation_tr": "'Due to' sebep ('nedeniyle') bildirir; '-e rağmen' (despite) ve 'tamamen yok olmasına' (abartı) şıkları elenir."
+  },
+  {
+    "id": "trans_en_008",
+    "direction": "en_to_tr",
+    "topic": "Bilim & Tıp",
+    "source": "The more frequently antibiotics are prescribed unnecessarily, the faster bacteria evolve resistance against life-saving treatments.",
+    "options": [
+      "Antibiyotikler gereksiz yere ne kadar sık reçete edilirse, bakteriler hayat kurtarıcı tedavilere karşı o kadar hızlı direnç geliştirir.",
+      "Antibiyotikler gereksiz yere sık reçete edildiğinde, bakteriler hayat kurtarıcı tedavilere karşı dirençlerini zamanla kaybeder.",
+      "Bakteriler hayat kurtarıcı tedavilere karşı hızla direnç geliştirdiği için antibiyotikler gereksiz yere reçete edilmemelidir.",
+      "Antibiyotikler ne kadar az reçete edilirse, bakterilerin hayat kurtarıcı tedavilere karşı direnç geliştirmesi o kadar hızlanır."
+    ],
+    "correct_index": 0,
+    "key_structure": "The more ..., the faster ... (Ne kadar ..., o kadar hızlı ...)",
+    "explanation_tr": "'The more ... the faster ...' doğru orantı kalıbı ('ne kadar sık ..., o kadar hızlı ...') yalnızca doğru şıkta korunmuştur."
+  },
+  {
+    "id": "trans_en_009",
+    "direction": "en_to_tr",
+    "topic": "Teknoloji",
+    "source": "Were solar storage batteries to become significantly cheaper, renewable grids could replace fossil-fuel power plants much sooner than projected.",
+    "options": [
+      "Güneş enerjisi depolama pilleri belirgin biçimde ucuzlasaydı, yenilenebilir şebekeler fosil yakıtlı santrallerin yerini öngörülenden çok daha erken alabilirdi.",
+      "Güneş enerjisi depolama pilleri belirgin biçimde ucuzladığı için, yenilenebilir şebekeler fosil yakıtlı santrallerin yerini şimdiden almıştır.",
+      "Güneş enerjisi depolama pilleri ucuzlasa bile, yenilenebilir şebekeler fosil yakıtlı santrallerin yerini öngörülenden erken alamaz.",
+      "Güneş enerjisi depolama pilleri geçmişte ucuzlamış olsaydı, fosil yakıtlı santraller hiç kurulmamış olurdu."
+    ],
+    "correct_index": 0,
+    "key_structure": "Were ... to V1 (Devrik Type-2 koşul: -saydı) · could replace (yerini alabilirdi)",
+    "explanation_tr": "Devrik Type-2 koşul ('Were ... to become' → 'ucuzlasaydı') ve 'could replace' ('yerini alabilirdi') uyumu belirleyicidir."
+  },
+  {
+    "id": "trans_en_010",
+    "direction": "en_to_tr",
+    "topic": "Tarih & Toplum",
+    "source": "Despite its modest geographical size, the ancient port city served as a vital crossroads for merchants traveling between Asia and the Mediterranean.",
+    "options": [
+      "Mütevazı coğrafi boyutuna rağmen, kadim liman kenti Asya ile Akdeniz arasında yolculuk eden tüccarlar için hayati bir kavşak görevi görmüştür.",
+      "Mütevazı coğrafi boyutu nedeniyle, kadim liman kenti Asya ile Akdeniz arasındaki tüccarlar tarafından nadiren ziyaret edilmiştir.",
+      "Kadim liman kenti Asya ile Akdeniz arasında hayati bir kavşak olduğundan, coğrafi olarak hızla büyümüştür.",
+      "Mütevazı coğrafi boyutunun yanı sıra, kadim liman kenti Asya ile Akdeniz arasındaki tüccarlar için önemli bir kavşaktı."
+    ],
+    "correct_index": 0,
+    "key_structure": "Despite (-e rağmen) · served as (görevi görmüştür) · vital crossroads (hayati kavşak)",
+    "explanation_tr": "'Despite' kesinlikle '-e rağmen' ister; 'nedeniyle' ve 'yanı sıra' (in addition to) şıkları anında elenir."
+  },
+  {
+    "id": "trans_en_011",
+    "direction": "en_to_tr",
+    "topic": "Bilim & Tıp",
+    "source": "It is widely acknowledged that early childhood nutrition exerts a profound influence on cognitive development throughout adulthood.",
+    "options": [
+      "Erken çocukluk dönemi beslenmesinin, yetişkinlik boyunca bilişsel gelişim üzerinde derin bir etki yarattığı yaygın olarak kabul edilmektedir.",
+      "Erken çocukluk dönemi beslenmesinin yalnızca çocukluk yıllarında bilişsel gelişimi etkilediği yaygın olarak bilinmektedir.",
+      "Yetişkinlik boyunca bilişsel gelişimi destekleyen tek faktörün erken çocukluk beslenmesi olduğu kabul edilmektedir.",
+      "Erken çocukluk dönemi beslenmesi bilişsel gelişimi derinlemesine etkilediğinde, yetişkinlikte hastalık riski tamamen ortadan kalkar."
+    ],
+    "correct_index": 0,
+    "key_structure": "It is widely acknowledged that (yaygın olarak kabul edilmektedir) · throughout (boyunca)",
+    "explanation_tr": "'It is widely acknowledged' ('yaygın olarak kabul edilmektedir') ve 'throughout adulthood' ('yetişkinlik boyunca') anahtar ipuçlarıdır."
+  },
+  {
+    "id": "trans_en_012",
+    "direction": "en_to_tr",
+    "topic": "Çevre & İklim",
+    "source": "Wetlands act as natural sponges that absorb excess floodwater while simultaneously filtering agricultural pollutants before they reach rivers.",
+    "options": [
+      "Sulak alanlar, fazla sel suyunu emen ve aynı zamanda tarımsal kirleticileri nehirlere ulaşmadan önce süzen doğal süngerler gibi işlev görür.",
+      "Sulak alanlar fazla sel suyunu emmesine rağmen, tarımsal kirleticilerin nehirlere ulaşmasını engelleyemez.",
+      "Tarımsal kirleticiler nehirlere ulaştıktan sonra, sulak alanlar doğal süngerler gibi fazla sel suyunu emer.",
+      "Sulak alanlar yalnızca fazla sel suyunu emmekle kalmaz, aynı zamanda nehirlerdeki tarımsal kirleticileri de artırır."
+    ],
+    "correct_index": 0,
+    "key_structure": "act as (gibi işlev görür) · while simultaneously (aynı zamanda) · before (önce)",
+    "explanation_tr": "'Before they reach rivers' ('nehirlere ulaşmadan önce') ve 'filtering' ('süzen') ifadeleri diğer şıkları eler."
+  },
+  {
+    "id": "trans_en_013",
+    "direction": "en_to_tr",
+    "topic": "Teknoloji",
+    "source": "Because satellites continuously monitor atmospheric moisture, meteorologists can now forecast severe storms days before they strike populated coasts.",
+    "options": [
+      "Uydular atmosferik nemi kesintisiz olarak izlediği için, meteorologlar artık şiddetli fırtınaları yoğun nüfuslu kıyıları vurmadan günler önce tahmin edebilmektedir.",
+      "Uydular atmosferik nemi kesintisiz izlese de, meteorologlar şiddetli fırtınaları kıyıları vurmadan önce nadiren tahmin edebilmektedir.",
+      "Meteorologlar şiddetli fırtınaları günler önceden tahmin edebildiği için, uydular atmosferik nemi izlemeye başlamıştır.",
+      "Uydular atmosferik nemi izledikten sonra, şiddetli fırtınaların yoğun nüfuslu kıyıları vurması tamamen önlenebilmektedir."
+    ],
+    "correct_index": 0,
+    "key_structure": "Because (-dığı için) · can now forecast (artık tahmin edebilmektedir)",
+    "explanation_tr": "Neden-sonuç yönü önemlidir: Uyduların izlemesi sebep, meteorologların tahmin edebilmesi sonuçtur; ters çevrilmiş şık elenir."
+  },
+  {
+    "id": "trans_en_014",
+    "direction": "en_to_tr",
+    "topic": "Tarih & Toplum",
+    "source": "Contrary to the assumption that medieval cities were entirely stagnant, historical tax records reveal vibrant networks of artisans and guilds.",
+    "options": [
+      "Orta Çağ kentlerinin tamamen durağan olduğu varsayımının aksine, tarihi vergi kayıtları zanaatkarlar ve loncalardan oluşan canlı ağları ortaya koymaktadır.",
+      "Orta Çağ kentlerinin tamamen durağan olduğu varsayımı doğrultusunda, tarihi vergi kayıtları loncaların zayıfladığını göstermektedir.",
+      "Tarihi vergi kayıtları zanaatkarların ve loncaların canlı ağlarını ortaya koyduğu için, Orta Çağ kentlerinin durağan olduğu varsayılmıştır.",
+      "Orta Çağ kentleri tamamen durağan olmasına rağmen, tarihi vergi kayıtları hiçbir lonca faaliyetine rastlanmadığını belirtir."
+    ],
+    "correct_index": 0,
+    "key_structure": "Contrary to (-nın aksine) · reveal (ortaya koymaktadır)",
+    "explanation_tr": "'Contrary to' ('-nın aksine') kesin zıtlık verir; 'varsayımı doğrultusunda' ve sebep-sonuç kuran şıklar elenir."
+  },
+  {
+    "id": "trans_en_015",
+    "direction": "en_to_tr",
+    "topic": "Bilim & Tıp",
+    "source": "Not until researchers analyzed deep-ocean sediment cores did they realize how abruptly ancient climate shifts had occurred.",
+    "options": [
+      "Araştırmacılar, kadim iklim değişimlerinin ne kadar ani gerçekleştiğini ancak derin okyanus tortu çekirdeklerini analiz ettikten sonra fark ettiler.",
+      "Araştırmacılar derin okyanus tortu çekirdeklerini analiz etmeden önce bile kadim iklim değişimlerinin ani olduğunu biliyorlardı.",
+      "Derin okyanus tortu çekirdeklerini analiz eden araştırmacılar, kadim iklim değişimlerinin son derece yavaş gerçekleştiğini kanıtladılar.",
+      "Araştırmacılar derin okyanus tortu çekirdeklerini analiz etmedikçe, kadim iklim değişimlerinin nedenini asla anlayamayacaklar."
+    ],
+    "correct_index": 0,
+    "key_structure": "Not until ... did they realize (ancak ... sonra fark ettiler · devrik geçmiş zaman)",
+    "explanation_tr": "'Not until ... did they realize' geçmiş zamanda 'ancak ... ettikten sonra fark ettiler' anlamı verir."
+  },
+  {
+    "id": "trans_en_016",
+    "direction": "en_to_tr",
+    "topic": "Teknoloji",
+    "source": "Quantum encryption promises virtually unbreakable communication, yet scaling the hardware for everyday commercial networks remains a formidable challenge.",
+    "options": [
+      "Kuantum şifreleme neredeyse kırılmaz bir iletişim vaat etse de, donanımı günlük ticari ağlar için ölçeklendirmek hâlâ çetin bir zorluk olmayı sürdürmektedir.",
+      "Kuantum şifreleme neredeyse kırılmaz bir iletişim vaat ettiği için, donanım günlük ticari ağlarda yaygın biçimde kullanılmaktadır.",
+      "Donanımı günlük ticari ağlar için ölçeklendirmek kolay olduğundan, kuantum şifreleme kırılmaz iletişim sunmaktadır.",
+      "Kuantum şifreleme kırılmaz iletişim sunamadığı için, günlük ticari ağlarda donanım ölçeklendirmesi zorlaşmaktadır."
+    ],
+    "correct_index": 0,
+    "key_structure": "yet (buna rağmen / -sa da) · formidable challenge (çetin bir zorluk)",
+    "explanation_tr": "'Yet' iki cümle arasında zıtlık kurar; 'yaygın kullanılmaktadır' ve sebep-sonuç kuran şıklar elenir."
+  },
+  {
+    "id": "trans_en_017",
+    "direction": "en_to_tr",
+    "topic": "Çevre & İklim",
+    "source": "Provided that local farmers receive technical training and fair market access, sustainable agroforestry can simultaneously boost incomes and restore degraded soils.",
+    "options": [
+      "Yerel çiftçilere teknik eğitim ve adil pazar erişimi sağlanması şartıyla, sürdürülebilir tarımsal ormancılık aynı anda hem gelirleri artırabilir hem de bozulmuş toprakları onarabilir.",
+      "Yerel çiftçilere teknik eğitim ve adil pazar erişimi sağlansa bile, sürdürülebilir tarımsal ormancılık bozulmuş toprakları onaramaz.",
+      "Yerel çiftçiler teknik eğitim ve adil pazar erişimi aldığı için, sürdürülebilir tarımsal ormancılık gelirleri şimdiden artırmıştır.",
+      "Sürdürülebilir tarımsal ormancılık gelirleri artırdığı sürece, yerel çiftçilerin teknik eğitime ihtiyacı kalmayacaktır."
+    ],
+    "correct_index": 0,
+    "key_structure": "Provided that (-ması şartıyla) · can simultaneously (aynı anda ... -abilir)",
+    "explanation_tr": "'Provided that' olumlu koşul ('-ması şartıyla') ve 'can' olasılık ('artırabilir / onarabilir') verir."
+  },
+  {
+    "id": "trans_en_018",
+    "direction": "en_to_tr",
+    "topic": "Tarih & Toplum",
+    "source": "What distinguishes modern public libraries from their historical predecessors is their commitment to providing free digital literacy resources to all citizens.",
+    "options": [
+      "Modern halk kütüphanelerini tarihi öncüllerinden ayıran şey, tüm yurttaşlara ücretsiz dijital okuryazarlık kaynakları sunma taahhütleridir.",
+      "Modern halk kütüphaneleri tarihi öncüllerine benzer biçimde yalnızca basılı kitapları tüm yurttaşlara ücretsiz sunmaktadır.",
+      "Tüm yurttaşlara ücretsiz dijital okuryazarlık kaynakları sunan tarihi kütüphaneler, modern kütüphanelerden daha kapsamlıydı.",
+      "Modern halk kütüphanelerinin tarihi öncüllerinden ayrılmasının nedeni, ücretli dijital kaynaklara geçiş yapmalarıdır."
+    ],
+    "correct_index": 0,
+    "key_structure": "What distinguishes X from Y is ... (X'i Y'den ayıran şey ... -dir)",
+    "explanation_tr": "'What distinguishes ... is ...' isim cümleciği (Noun Clause) 'ayıran şey ...-dir' şeklinde çevrilir."
+  },
+  {
+    "id": "trans_en_019",
+    "direction": "en_to_tr",
+    "topic": "Bilim & Tıp",
+    "source": "Chronic stress triggers the prolonged release of cortisol, which over time can weaken immune defenses and elevate blood pressure.",
+    "options": [
+      "Kronik stres uzun süreli kortizol salınımını tetikler; bu da zamanla bağışıklık savunmasını zayıflatabilir ve kan basıncını yükseltebilir.",
+      "Kronik stres uzun süreli kortizol salınımını önlediği için zamanla bağışıklık savunmasını güçlendirir ve kan basıncını düşürür.",
+      "Bağışıklık savunması zayıfladığı ve kan basıncı yükseldiği için kronik stres kortizol salınımını azaltır.",
+      "Kronik stres yalnızca kısa süreli kortizol salınımına yol açar ve bu durum kan basıncını nadiren etkiler."
+    ],
+    "correct_index": 0,
+    "key_structure": "triggers (tetikler) · which over time can (bu da zamanla ... -abilir)",
+    "explanation_tr": "'Triggers' (tetikler), 'weaken' (zayıflatabilir) ve 'elevate' (yükseltebilir) fiillerinin yönü diğer şıkları anında eler."
+  },
+  {
+    "id": "trans_en_020",
+    "direction": "en_to_tr",
+    "topic": "Çevre & İklim",
+    "source": "Had urban planners preserved the river's natural floodplains, the autumn storm would not have inundated downtown neighborhoods.",
+    "options": [
+      "Şehir plancıları nehrin doğal taşkın yataklarını korumuş olsaydı, sonbahar fırtınası kent merkezi mahallelerini sular altında bırakmazdı.",
+      "Şehir plancıları nehrin doğal taşkın yataklarını koruduğu için, sonbahar fırtınası kent merkezi mahallelerine zarar vermedi.",
+      "Şehir plancıları nehrin doğal taşkın yataklarını korursa, sonbahar fırtınası kent merkezi mahallelerini sular altında bırakmayacaktır.",
+      "Şehir plancıları nehrin doğal taşkın yataklarını korumuş olsaydı bile, sonbahar fırtınası mahalleleri yine de basardı."
+    ],
+    "correct_index": 0,
+    "key_structure": "Had ... preserved (Devrik Type-3: korumuş olsaydı) · would not have inundated (sular altında bırakmazdı)",
+    "explanation_tr": "Devrik Type-3 koşul geçmişe dönük gerçekleşmemiş durumdur ('korumuş olsaydı ... bırakmazdı'); gelecek zaman ve '-sa bile' elenir."
+  },
+  {
+    "id": "trans_en_021",
+    "direction": "en_to_tr",
+    "topic": "Teknoloji",
+    "source": "Rather than replacing human teachers, adaptive learning software is most effective when used to personalize practice for struggling students.",
+    "options": [
+      "Uyarlanabilir öğrenme yazılımları, insan öğretmenlerin yerini almaktan ziyade, zorlanan öğrenciler için alıştırmaları kişiselleştirmek amacıyla kullanıldığında en etkilidir.",
+      "Uyarlanabilir öğrenme yazılımları, zorlanan öğrenciler için alıştırmaları kişiselleştirdiğinden insan öğretmenlerin yerini tamamen almaktadır.",
+      "İnsan öğretmenlerin yerini alan uyarlanabilir öğrenme yazılımları, yalnızca başarılı öğrencilerde etkili olmaktadır.",
+      "Uyarlanabilir öğrenme yazılımları, insan öğretmenlerin yerini almadıkça zorlanan öğrenciler için etkili olamaz."
+    ],
+    "correct_index": 0,
+    "key_structure": "Rather than (-maktan ziyade) · is most effective when used (kullanıldığında en etkilidir)",
+    "explanation_tr": "'Rather than' ('-maktan ziyade') ve 'when used' ('kullanıldığında') yapısı yalnızca ilk şıkta doğru verilmiştir."
+  },
+  {
+    "id": "trans_en_022",
+    "direction": "en_to_tr",
+    "topic": "Tarih & Toplum",
+    "source": "So severe was the volcanic winter of 536 CE that crops failed across Europe and Asia, triggering widespread famine.",
+    "options": [
+      "MS 536 yılındaki volkanik kış o kadar şiddetliydi ki Avrupa ve Asya genelinde ekinler mahvoldu ve bu durum yaygın kıtlığı tetikledi.",
+      "MS 536 yılındaki volkanik kış şiddetli olmasına rağmen, Avrupa ve Asya'daki ekinler kıtlıktan etkilenmedi.",
+      "Avrupa ve Asya'da yaygın kıtlık yaşandığı için MS 536 yılında şiddetli bir volkanik kış meydana geldi.",
+      "MS 536 yılındaki volkanik kış o kadar kısa sürdü ki yalnızca Avrupa'da sınırlı bir ekin kaybına yol açtı."
+    ],
+    "correct_index": 0,
+    "key_structure": "So severe was X that ... (X o kadar şiddetliydi ki ... · devrik yapı)",
+    "explanation_tr": "'So + sıfat + be + özne + that' devrik yapısı 'o kadar ... idi ki' şeklinde çevrilir."
+  },
+  {
+    "id": "trans_en_023",
+    "direction": "en_to_tr",
+    "topic": "Bilim & Tıp",
+    "source": "In addition to reducing inflammation, omega-3 fatty acids found in cold-water fish support healthy retinal and neural function.",
+    "options": [
+      "Soğuk su balıklarında bulunan omega-3 yağ asitleri, iltihabı azaltmanın yanı sıra sağlıklı retina ve sinir işlevini de destekler.",
+      "Soğuk su balıklarında bulunan omega-3 yağ asitleri iltihabı azaltmasına rağmen, retina ve sinir işlevini desteklemez.",
+      "İltihabı azalttığı için yalnızca soğuk su balıklarında bulunan omega-3 yağ asitleri retina işlevini koruyabilir.",
+      "Sağlıklı retina ve sinir işlevini destekleyen omega-3 yağ asitleri, soğuk su balıklarındaki iltihabı artırır."
+    ],
+    "correct_index": 0,
+    "key_structure": "In addition to (-nın yanı sıra) · found in (bulunan) · support (destekler)",
+    "explanation_tr": "'In addition to' ekleme ('-nın yanı sıra') yapar; zıtlık ('-e rağmen') ve 'yalnızca' kısıtlaması elenir."
+  },
+  {
+    "id": "trans_en_024",
+    "direction": "en_to_tr",
+    "topic": "Çevre & İklim",
+    "source": "Whether a wildfire becomes catastrophic depends largely on wind velocity, drought severity, and the density of dry forest undergrowth.",
+    "options": [
+      "Bir orman yangınının yıkıcı hale gelip gelmeyeceği büyük ölçüde rüzgar hızına, kuraklık şiddetine ve kuru orman altı bitki örtüsünün yoğunluğuna bağlıdır.",
+      "Bir orman yangını yıkıcı hale geldiğinde, rüzgar hızı ve kuraklık şiddeti kendiliğinden azalır.",
+      "Rüzgar hızı ve kuraklık şiddeti yüksek olsa bile, bir orman yangınının yıkıcı hale gelmesi yalnızca bitki yoğunluğuna bağlıdır.",
+      "Bir orman yangınının yıkıcı hale gelmesi, rüzgar hızı ve kuraklık şiddetinden bağımsız olarak gerçekleşir."
+    ],
+    "correct_index": 0,
+    "key_structure": "Whether ... (-ıp -mayacağı) · depends largely on (büyük ölçüde ...-e bağlıdır)",
+    "explanation_tr": "'Whether' özne konumunda '-ıp -mayacağı' anlamı verir ve 'depends largely on' ('büyük ölçüde bağlıdır') ana yüklemdir."
+  },
+  {
+    "id": "trans_en_025",
+    "direction": "en_to_tr",
+    "topic": "Teknoloji",
+    "source": "Desalination offers a dependable supply of fresh water for arid regions; however, disposing of concentrated brine safely poses an ecological dilemma.",
+    "options": [
+      "Tuzdan arındırma kurak bölgeler için güvenilir bir tatlı su kaynağı sunar; ancak yoğun tuzlu atığın güvenli biçimde bertaraf edilmesi ekolojik bir ikilem oluşturmaktadır.",
+      "Tuzdan arındırma kurak bölgeler için güvenilir bir tatlı su kaynağı sunduğu için yoğun tuzlu atığın bertaraf edilmesi ekolojik sorun yaratmaz.",
+      "Yoğun tuzlu atığın güvenli biçimde bertaraf edilmesi kolay olduğundan, tuzdan arındırma kurak bölgelerde yaygınlaşmıştır.",
+      "Tuzdan arındırma kurak bölgelere tatlı su sağlayamadığı gibi yoğun tuzlu atık nedeniyle ekolojik ikilem de yaratır."
+    ],
+    "correct_index": 0,
+    "key_structure": "however (ancak) · dependable supply (güvenilir kaynak) · poses a dilemma (ikilem oluşturmaktadır)",
+    "explanation_tr": "'However' zıtlık ('ancak') kurar; olumlu ilk cümle ile olumsuz ikinci cümleyi birbirine bağlayan tek doğru şık A'dır."
+  },
+  {
+    "id": "trans_tr_001",
+    "direction": "tr_to_en",
+    "topic": "Bilim & Tıp",
+    "source": "Düzenli fiziksel egzersiz yalnızca kas gücünü artırmakla kalmaz, aynı zamanda kaygı ve depresyon belirtilerini de belirgin biçimde hafifletir.",
+    "options": [
+      "Regular physical exercise not only increases muscle strength but also significantly alleviates symptoms of anxiety and depression.",
+      "Because regular physical exercise increases muscle strength, it rarely alleviates symptoms of anxiety and depression.",
+      "Although regular physical exercise increases muscle strength, it cannot alleviate symptoms of anxiety and depression.",
+      "Regular physical exercise increases muscle strength rather than alleviating symptoms of anxiety and depression."
+    ],
+    "correct_index": 0,
+    "key_structure": "yalnızca ... kalmaz, aynı zamanda ... → not only ... but also",
+    "explanation_tr": "'Yalnızca ... kalmaz, aynı zamanda ...' yapısı birebir 'not only ... but also' ile karşılanır; 'rather than' ve 'although' elenir."
+  },
+  {
+    "id": "trans_tr_002",
+    "direction": "tr_to_en",
+    "topic": "Çevre & İklim",
+    "source": "Kutup buzulları hızla erimeye devam ettiği için, küresel deniz seviyelerinin bu yüzyılın sonuna kadar belirgin biçimde yükselmesi beklenmektedir.",
+    "options": [
+      "Because polar glaciers continue to melt rapidly, global sea levels are expected to rise substantially by the end of this century.",
+      "Despite polar glaciers melting rapidly, global sea levels are not expected to rise by the end of this century.",
+      "Unless polar glaciers continue to melt rapidly, global sea levels will rise substantially by the end of this century.",
+      "Polar glaciers continue to melt rapidly so that global sea levels can rise by the end of this century."
+    ],
+    "correct_index": 0,
+    "key_structure": "-dığı için → Because · beklenmektedir → are expected to (edilgen)",
+    "explanation_tr": "Sebep ('Because') + edilgen yüklem ('are expected to') uyumu doğru şıktadır; 'unless' ve 'so that' (amaç) elenir."
+  },
+  {
+    "id": "trans_tr_003",
+    "direction": "tr_to_en",
+    "topic": "Tarih & Toplum",
+    "source": "İpek Yolu üzerindeki kentler coğrafi olarak birbirinden uzak olsalar da, yüzyıllar boyunca yoğun bir kültürel ve bilimsel alışverişi sürdürmüştür.",
+    "options": [
+      "Although cities along the Silk Road were geographically distant from one another, they sustained vibrant cultural and scientific exchange for centuries.",
+      "Because cities along the Silk Road were geographically distant from one another, they abandoned cultural and scientific exchange for centuries.",
+      "Cities along the Silk Road were geographically distant, so they sustained cultural exchange only for a few decades.",
+      "In addition to being geographically distant, cities along the Silk Road prevented scientific exchange for centuries."
+    ],
+    "correct_index": 0,
+    "key_structure": "-salar da → Although · sürdürmüştür → sustained",
+    "explanation_tr": "'Uzak olsalar da' zıtlık bağlacı ('Although') gerektirir; sebep ('Because') ve ekleme ('In addition to') elenir."
+  },
+  {
+    "id": "trans_tr_004",
+    "direction": "tr_to_en",
+    "topic": "Teknoloji",
+    "source": "Siber güvenlik protokolleri düzenli olarak güncellenmedikçe, kritik hastane verileri fidye yazılımı saldırılarına karşı savunmasız kalacaktır.",
+    "options": [
+      "Unless cybersecurity protocols are updated regularly, critical hospital data will remain vulnerable to ransomware attacks.",
+      "Provided that cybersecurity protocols are updated regularly, critical hospital data will remain vulnerable to ransomware attacks.",
+      "Although cybersecurity protocols are updated regularly, critical hospital data became vulnerable to ransomware attacks.",
+      "If cybersecurity protocols had been updated regularly, critical hospital data would remain vulnerable today."
+    ],
+    "correct_index": 0,
+    "key_structure": "-medikçe → Unless · savunmasız kalacaktır → will remain vulnerable",
+    "explanation_tr": "'Güncellenmedikçe' olumsuz koşul ('Unless') ve gelecek zaman ('will remain') ister; 'Provided that' anlamı tersine çevirir."
+  },
+  {
+    "id": "trans_tr_005",
+    "direction": "tr_to_en",
+    "topic": "Bilim & Tıp",
+    "source": "Erken teşhis, birçok kanser türünde tedavi başarısını artıran en kritik etken olarak görülmektedir.",
+    "options": [
+      "Early diagnosis is regarded as the most critical factor that improves treatment success across many types of cancer.",
+      "Early diagnosis regards treatment success as the most critical factor in preventing all types of cancer.",
+      "Although early diagnosis improves treatment success, it is rarely regarded as a critical factor in cancer.",
+      "Treatment success is regarded as the factor that makes early diagnosis possible in many types of cancer."
+    ],
+    "correct_index": 0,
+    "key_structure": "görülmektedir → is regarded as (edilgen) · en kritik etken → the most critical factor",
+    "explanation_tr": "Edilgen yapı ('is regarded as') ve özne-nesne sırası ('Early diagnosis' özne) diğer şıkları eler."
+  },
+  {
+    "id": "trans_tr_006",
+    "direction": "tr_to_en",
+    "topic": "Çevre & İklim",
+    "source": "Aşırı plastik kullanımının deniz ekosistemleri üzerindeki yıkıcı etkisine rağmen, küresel üretim son yirmi yılda iki katından fazla artmıştır.",
+    "options": [
+      "Despite the devastating impact of excessive plastic use on marine ecosystems, global production has more than doubled over the past two decades.",
+      "Owing to the devastating impact of excessive plastic use on marine ecosystems, global production has doubled over the past two decades.",
+      "Global production has more than doubled over the past two decades, whereas plastic use has no impact on marine ecosystems.",
+      "Even if excessive plastic use had a devastating impact on marine ecosystems, global production would double."
+    ],
+    "correct_index": 0,
+    "key_structure": "-e rağmen (isim öbeği) → Despite · iki katından fazla artmıştır → has more than doubled",
+    "explanation_tr": "İsim öbeğiyle zıtlık ('Despite') + Present Perfect ('has more than doubled') birebir örtüşür."
+  },
+  {
+    "id": "trans_tr_007",
+    "direction": "tr_to_en",
+    "topic": "Tarih & Toplum",
+    "source": "Antik Roma mühendisleri tarafından inşa edilen su kemerlerinin bazıları, aradan iki bin yıl geçmesine rağmen hâlâ ayaktadır.",
+    "options": [
+      "Some of the aqueducts built by ancient Roman engineers are still standing even though two thousand years have passed.",
+      "All of the aqueducts built by ancient Roman engineers collapsed before two thousand years had passed.",
+      "Ancient Roman engineers built aqueducts because two thousand years had passed without water.",
+      "Some of the aqueducts that ancient Roman engineers will build are still standing after two thousand years."
+    ],
+    "correct_index": 0,
+    "key_structure": "bazıları → Some of · inşa edilen → built by · hâlâ ayaktadır → are still standing",
+    "explanation_tr": "'Bazıları' ('Some of') + 'hâlâ ayaktadır' ('are still standing') ve 'even though' uyumu tek doğru seçenektir."
+  },
+  {
+    "id": "trans_tr_008",
+    "direction": "tr_to_en",
+    "topic": "Teknoloji",
+    "source": "Yenilenebilir enerji yatırımları hızlandıkça, gelişmekte olan ülkeler ithal fosil yakıtlara olan bağımlılıklarını kademeli olarak azaltabilmektedir.",
+    "options": [
+      "As renewable energy investments accelerate, developing nations can gradually reduce their dependence on imported fossil fuels.",
+      "Although renewable energy investments accelerate, developing nations cannot reduce their dependence on imported fossil fuels.",
+      "Developing nations reduced their dependence on imported fossil fuels before renewable energy investments accelerated.",
+      "Unless renewable energy investments accelerate, developing nations will gradually reduce their dependence on fossil fuels."
+    ],
+    "correct_index": 0,
+    "key_structure": "-dıkça → As · azaltabilmektedir → can gradually reduce",
+    "explanation_tr": "Paralel gelişim ('As ... accelerate') ve yeterlilik ('can gradually reduce') diğer şıklardaki zıtlık/zaman tuzaklarını eler."
+  },
+  {
+    "id": "trans_tr_009",
+    "direction": "tr_to_en",
+    "topic": "Bilim & Tıp",
+    "source": "Yeterli D vitamini alımı kemik yoğunluğunu korumanın yanı sıra bağışıklık sisteminin dengeli çalışmasına da katkıda bulunur.",
+    "options": [
+      "In addition to preserving bone density, adequate vitamin D intake contributes to the balanced functioning of the immune system.",
+      "Instead of preserving bone density, adequate vitamin D intake contributes to the functioning of the immune system.",
+      "Despite preserving bone density, adequate vitamin D intake disrupts the balanced functioning of the immune system.",
+      "Adequate vitamin D intake preserves bone density only if the immune system functions in a balanced way."
+    ],
+    "correct_index": 0,
+    "key_structure": "-nın yanı sıra → In addition to · katkıda bulunur → contributes to",
+    "explanation_tr": "'-nın yanı sıra' ekleme bağlacı ('In addition to') gerektirir; 'Instead of' (yerine) ve 'only if' (koşul) elenir."
+  },
+  {
+    "id": "trans_tr_010",
+    "direction": "tr_to_en",
+    "topic": "Çevre & İklim",
+    "source": "Uzun süren kuraklık tahıl rekoltesini ciddi biçimde düşürdü; bunun sonucunda bölgesel gıda fiyatları birkaç ay içinde hızla yükseldi.",
+    "options": [
+      "Prolonged drought sharply lowered grain yields; consequently, regional food prices rose rapidly within a few months.",
+      "Prolonged drought sharply lowered grain yields; nevertheless, regional food prices rose rapidly within a few months.",
+      "Regional food prices rose rapidly within a few months because grain yields increased during the drought.",
+      "Prolonged drought lowered grain yields, whereas regional food prices fell sharply within a few months."
+    ],
+    "correct_index": 0,
+    "key_structure": "bunun sonucunda → consequently · yükseldi → rose rapidly",
+    "explanation_tr": "'Bunun sonucunda' sonuç bağlacı ('consequently') ister; 'nevertheless' (yine de) ve 'whereas' (oysa) elenir."
+  },
+  {
+    "id": "trans_tr_011",
+    "direction": "tr_to_en",
+    "topic": "Tarih & Toplum",
+    "source": "İki dilli büyüyen çocukların dikkat yönetimi ve problem çözme görevlerinde çoğunlukla daha yüksek bilişsel esneklik sergilediği bulunmuştur.",
+    "options": [
+      "Children raised bilingually have been found to exhibit greater cognitive flexibility in attention control and problem-solving tasks.",
+      "Children raised bilingually have found that attention control reduces cognitive flexibility in problem-solving tasks.",
+      "Although children are raised bilingually, they rarely exhibit cognitive flexibility in problem-solving tasks.",
+      "Attention control and problem-solving tasks are known to prevent children from growing up bilingually."
+    ],
+    "correct_index": 0,
+    "key_structure": "bulunmuştur → have been found to (edilgen) · sergilediği → to exhibit",
+    "explanation_tr": "Edilgen 'have been found to' ('bulunmuştur') yapısı etken 'have found' tuzağını anında eler."
+  },
+  {
+    "id": "trans_tr_012",
+    "direction": "tr_to_en",
+    "topic": "Teknoloji",
+    "source": "Yüksek hızlı demiryolu ağları kentler arası yolculuk süresini kısaltırken, kısa mesafeli uçuşlardan kaynaklanan karbon salımını da azaltır.",
+    "options": [
+      "High-speed rail networks shorten intercity travel time while also reducing carbon emissions from short-haul flights.",
+      "High-speed rail networks shorten intercity travel time, yet they increase carbon emissions from short-haul flights.",
+      "Because high-speed rail networks reduce carbon emissions, intercity travel time has become much longer.",
+      "Short-haul flights shorten intercity travel time while high-speed rail networks raise carbon emissions."
+    ],
+    "correct_index": 0,
+    "key_structure": "-ırken ... da → while also · azaltır → reducing",
+    "explanation_tr": "Her iki etki de olumlu ve paraleldir ('shorten ... while also reducing'); zıtlık kuran 'yet' şıkkı elenir."
+  },
+  {
+    "id": "trans_tr_013",
+    "direction": "tr_to_en",
+    "topic": "Bilim & Tıp",
+    "source": "Aşı programları küresel ölçekte eşgüdümlü yürütülmemiş olsaydı, çiçek hastalığının tamamen ortadan kaldırılması mümkün olmazdı.",
+    "options": [
+      "Had vaccination programs not been coordinated globally, the complete eradication of smallpox would not have been possible.",
+      "If vaccination programs are not coordinated globally, the complete eradication of smallpox will not be possible.",
+      "Because vaccination programs were not coordinated globally, the complete eradication of smallpox became impossible.",
+      "Even if vaccination programs had been coordinated globally, smallpox could not have been eradicated."
+    ],
+    "correct_index": 0,
+    "key_structure": "yürütülmemiş olsaydı → Had ... not been coordinated (Type-3) · mümkün olmazdı → would not have been possible",
+    "explanation_tr": "Geçmişe dönük hayali koşul ('yürütülmemiş olsaydı ... mümkün olmazdı') kesinlikle Type-3 ('Had ... would not have') gerektirir."
+  },
+  {
+    "id": "trans_tr_014",
+    "direction": "tr_to_en",
+    "topic": "Çevre & İklim",
+    "source": "Kentsel yeşil alanlar yalnızca yaz sıcaklığını düşürmek için değil, aynı zamanda kent sakinlerinin ruh sağlığını desteklemek için de vazgeçilmezdir.",
+    "options": [
+      "Urban green spaces are indispensable not only for lowering summer heat but also for supporting the mental health of city residents.",
+      "Urban green spaces are useful for lowering summer heat, yet they are unnecessary for the mental health of city residents.",
+      "City residents support urban green spaces only when summer heat threatens their mental health.",
+      "Urban green spaces lower summer heat rather than supporting the mental health of city residents."
+    ],
+    "correct_index": 0,
+    "key_structure": "vazgeçilmezdir → are indispensable · yalnızca ... değil, aynı zamanda → not only ... but also",
+    "explanation_tr": "'Indispensable' (vazgeçilmez) ve 'not only ... but also' kalıbı soruyu tek hamlede çözer."
+  },
+  {
+    "id": "trans_tr_015",
+    "direction": "tr_to_en",
+    "topic": "Tarih & Toplum",
+    "source": "Bir toplumun eğitim düzeyine yapılan uzun vadeli yatırımlar, yoksulluğu azaltmanın ve gelir eşitsizliğini daraltmanın en güvenilir yoludur.",
+    "options": [
+      "Long-term investments in a society's education level are the most reliable way to reduce poverty and narrow income disparity.",
+      "Reducing poverty and narrowing income disparity are the only ways to make long-term investments in education.",
+      "Although long-term investments in education reduce poverty, they rarely narrow income disparity in a society.",
+      "Long-term investments in education will be reliable only if poverty and income disparity disappear first."
+    ],
+    "correct_index": 0,
+    "key_structure": "en güvenilir yoludur → are the most reliable way · gelir eşitsizliği → income disparity",
+    "explanation_tr": "Özne 'Long-term investments in a society's education level' olarak başta kalmalı; özne-nesneyi ters çeviren B elenir."
+  },
+  {
+    "id": "trans_tr_016",
+    "direction": "tr_to_en",
+    "topic": "Teknoloji",
+    "source": "Otonom araçların güvenli biçimde çalışabilmesi, sensörlerin olumsuz hava koşullarında bile çevreyi hatasız algılamasına bağlıdır.",
+    "options": [
+      "The safe operation of autonomous vehicles depends on sensors accurately perceiving their surroundings even in adverse weather conditions.",
+      "Autonomous vehicles operate safely because sensors never fail to perceive their surroundings in adverse weather.",
+      "Even though autonomous vehicles operate safely, their sensors cannot perceive surroundings in adverse weather.",
+      "Sensors accurately perceive adverse weather conditions so that autonomous vehicles can stop operating safely."
+    ],
+    "correct_index": 0,
+    "key_structure": "-mesine bağlıdır → depends on · olumsuz hava koşullarında bile → even in adverse weather",
+    "explanation_tr": "Ana yüklem 'depends on' ('bağlıdır') ve 'even in adverse weather' ('olumsuz hava koşullarında bile') birebir eşleşir."
+  },
+  {
+    "id": "trans_tr_017",
+    "direction": "tr_to_en",
+    "topic": "Bilim & Tıp",
+    "source": "Klinik araştırmacılar, yeni ilacın etkinliğini doğrulamak amacıyla üç farklı ülkeden binlerce gönüllüyü iki yıl boyunca izledi.",
+    "options": [
+      "In order to verify the efficacy of the new drug, clinical researchers monitored thousands of volunteers from three different countries for two years.",
+      "Clinical researchers verified the efficacy of the new drug before monitoring thousands of volunteers from three countries.",
+      "Thousands of volunteers from three countries monitored clinical researchers for two years to test the new drug.",
+      "Because the efficacy of the new drug had already been verified, researchers stopped monitoring volunteers after two years."
+    ],
+    "correct_index": 0,
+    "key_structure": "amacıyla → In order to · izledi → monitored · doğrulamak → verify",
+    "explanation_tr": "Amaç bağlacı ('In order to verify') + doğru özne ('clinical researchers monitored') diğer şıkları eler."
+  },
+  {
+    "id": "trans_tr_018",
+    "direction": "tr_to_en",
+    "topic": "Çevre & İklim",
+    "source": "Biyolojik çeşitlilik kaybı ne kadar hızlanırsa, tarımsal sistemlerin iklim şoklarına dayanma kapasitesi o kadar zayıflar.",
+    "options": [
+      "The faster biodiversity loss accelerates, the weaker the capacity of agricultural systems to withstand climate shocks becomes.",
+      "As soon as biodiversity loss accelerates, agricultural systems strengthen their capacity to withstand climate shocks.",
+      "Although biodiversity loss accelerates rapidly, agricultural systems withstand climate shocks without difficulty.",
+      "Agricultural systems withstand climate shocks better whenever biodiversity loss accelerates."
+    ],
+    "correct_index": 0,
+    "key_structure": "ne kadar hızlanırsa, o kadar zayıflar → The faster ..., the weaker ...",
+    "explanation_tr": "'The faster ..., the weaker ...' çift karşılaştırma yapısı Türkçe 'ne kadar ..., o kadar ...' kalıbının tek tam karşılığıdır."
+  },
+  {
+    "id": "trans_tr_019",
+    "direction": "tr_to_en",
+    "topic": "Tarih & Toplum",
+    "source": "Tarihçiler, el yazmasının kime ait olduğunu kesin olarak belirleyebilmek için mürekkep kimyasını ve yazı üslubunu birlikte inceledi.",
+    "options": [
+      "Historians examined both the ink chemistry and the writing style together to determine definitively who the manuscript belonged to.",
+      "Historians examined the ink chemistry rather than the writing style to determine who owned the manuscript.",
+      "Because historians could not determine who the manuscript belonged to, they refused to examine its ink chemistry.",
+      "The ink chemistry and writing style were ignored by historians who wanted to identify the manuscript's author."
+    ],
+    "correct_index": 0,
+    "key_structure": "birlikte inceledi → examined both ... and ... together · belirleyebilmek için → to determine",
+    "explanation_tr": "'Birlikte inceledi' ('examined both ... and ... together') ifadesi 'rather than' ve 'ignored' şıklarını anında eler."
+  },
+  {
+    "id": "trans_tr_020",
+    "direction": "tr_to_en",
+    "topic": "Teknoloji",
+    "source": "Açık kaynaklı yazılımlar geliştiricilerin kodu özgürce denetlemesine olanak tanıdığı için, güvenlik açıkları çoğunlukla çok daha hızlı giderilir.",
+    "options": [
+      "Since open-source software enables developers to audit the code freely, security vulnerabilities are often resolved much more quickly.",
+      "Although open-source software enables developers to audit the code freely, security vulnerabilities are never resolved quickly.",
+      "Security vulnerabilities are resolved quickly unless open-source software enables developers to audit the code.",
+      "Open-source software prevents developers from auditing the code freely so that vulnerabilities can be hidden."
+    ],
+    "correct_index": 0,
+    "key_structure": "olanak tanıdığı için → Since ... enables · giderilir → are often resolved (edilgen)",
+    "explanation_tr": "'Since' (sebep) + edilgen 'are often resolved' ('çoğunlukla giderilir') uyumu doğru cevabı netleştirir."
+  },
+  {
+    "id": "trans_tr_021",
+    "direction": "tr_to_en",
+    "topic": "Bilim & Tıp",
+    "source": "Araştırmacılar, kronik uykusuzluğun yalnızca dikkat dağınıklığına değil, aynı zamanda metabolik bozukluklara da yol açabileceği konusunda uyarıyor.",
+    "options": [
+      "Researchers warn that chronic insomnia can lead not only to impaired attention but also to metabolic disorders.",
+      "Researchers warn that chronic insomnia leads to metabolic disorders only when attention is not impaired.",
+      "Chronic insomnia is warned by researchers to prevent both impaired attention and metabolic disorders.",
+      "Despite warning about impaired attention, researchers argue that chronic insomnia has no effect on metabolism."
+    ],
+    "correct_index": 0,
+    "key_structure": "konusunda uyarıyor → warn that · yol açabileceği → can lead to",
+    "explanation_tr": "'Warn that' + 'can lead not only to ... but also to ...' yapısı hem olasılığı hem eklemeyi eksiksiz karşılar."
+  },
+  {
+    "id": "trans_tr_022",
+    "direction": "tr_to_en",
+    "topic": "Çevre & İklim",
+    "source": "Yeraltı su rezervlerinin bilinçsizce tüketilmesi, kurak tarım havzalarında geri dönüşü olmayan toprak çökmelerine neden olmaktadır.",
+    "options": [
+      "The reckless depletion of groundwater reserves causes irreversible land subsidence in arid agricultural basins.",
+      "Irreversible land subsidence in arid agricultural basins causes the reckless depletion of groundwater reserves.",
+      "Although groundwater reserves are depleted recklessly, arid agricultural basins rarely experience land subsidence.",
+      "The careful preservation of groundwater reserves leads to irreversible land subsidence in arid basins."
+    ],
+    "correct_index": 0,
+    "key_structure": "bilinçsizce tüketilmesi → reckless depletion · neden olmaktadır → causes",
+    "explanation_tr": "Özne-nesne sırasına dikkat: Tüketim sebep, toprak çökmesi sonuçtur; B şıkkı neden ile sonucu ters çevirmiştir."
+  },
+  {
+    "id": "trans_tr_023",
+    "direction": "tr_to_en",
+    "topic": "Tarih & Toplum",
+    "source": "Yaygın inanışın aksine, erken tarım toplumları avcı-toplayıcılara kıyasla her zaman daha sağlıklı ve daha uzun ömürlü olmamıştır.",
+    "options": [
+      "Contrary to popular belief, early agricultural societies were not always healthier or longer-lived compared with hunter-gatherers.",
+      "In line with popular belief, early agricultural societies were always healthier and longer-lived than hunter-gatherers.",
+      "Early agricultural societies were healthier than hunter-gatherers, whereas popular belief claims the opposite.",
+      "Because of popular belief, early agricultural societies lived longer than hunter-gatherers."
+    ],
+    "correct_index": 0,
+    "key_structure": "Yaygın inanışın aksine → Contrary to popular belief · her zaman ... olmamıştır → were not always",
+    "explanation_tr": "'Contrary to popular belief' ve olumsuz geçmiş zaman ('were not always') diğer tüm şıkları eler."
+  },
+  {
+    "id": "trans_tr_024",
+    "direction": "tr_to_en",
+    "topic": "Teknoloji",
+    "source": "Katı hal pillerinin seri üretimi ekonomik olarak uygulanabilir hale gelirse, elektrikli araçların menzili tek şarjla iki katına çıkabilir.",
+    "options": [
+      "If mass production of solid-state batteries becomes economically viable, the range of electric vehicles could double on a single charge.",
+      "If mass production of solid-state batteries had become viable, the range of electric vehicles would double today.",
+      "Although mass production of solid-state batteries is economically viable, electric vehicles cannot double their range.",
+      "Unless mass production of solid-state batteries becomes viable, the range of electric vehicles will double on a single charge."
+    ],
+    "correct_index": 0,
+    "key_structure": "hale gelirse → If ... becomes (Type-1) · iki katına çıkabilir → could double",
+    "explanation_tr": "Geleceğe dönük gerçek koşul ('If ... becomes ... could double') gerekir; Type-3 ('had become') ve 'Unless' elenir."
+  },
+  {
+    "id": "trans_tr_025",
+    "direction": "tr_to_en",
+    "topic": "Bilim & Tıp",
+    "source": "Bağırsak mikrobiyotasındaki dengesizliklerin bağışıklık yanıtını ve ruh halini nasıl etkilediği, son yıllarda sinirbilimin en hızlı büyüyen araştırma alanlarından biri haline gelmiştir.",
+    "options": [
+      "How imbalances in the gut microbiota affect immune response and mood has become one of the fastest-growing research fields in neuroscience in recent years.",
+      "Imbalances in the gut microbiota affect immune response and mood because neuroscience has grown rapidly in recent years.",
+      "Although neuroscience has grown rapidly in recent years, researchers still ignore how gut microbiota affects mood.",
+      "One of the fastest-growing fields in neuroscience is proving that gut microbiota has no link to immune response or mood."
+    ],
+    "correct_index": 0,
+    "key_structure": "nasıl etkilediği → How ... affect (Noun Clause özne) · haline gelmiştir → has become",
+    "explanation_tr": "'How imbalances ... affect ...' isim cümleciği tüm cümlenin öznesidir ve tekil yüklem ('has become') alır."
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "int_001",
+    "word": "ABUNDANT",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "bol, bereketli",
+    "answer_tr": "BEREKETLİ",
+    "synonyms": ["plentiful", "ample", "copious"],
+    "example_sentence": "Solar radiation is an _____ renewable resource across Mediterranean countries."
+  },
+  {
+    "id": "int_002",
+    "word": "ACQUIRE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "edinmek, kazanmak",
+    "answer_tr": "EDİNMEK",
+    "synonyms": ["obtain", "gain", "procure"],
+    "example_sentence": "Children naturally _____ grammatical patterns through daily social interaction."
+  },
+  {
+    "id": "int_003",
+    "word": "ADEQUATE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "yeterli, elverişli",
+    "answer_tr": "YETERLİ",
+    "synonyms": ["sufficient", "satisfactory", "enough"],
+    "example_sentence": "Rural clinics often lack _____ funding to maintain modern diagnostic tools."
+  },
+  {
+    "id": "int_004",
+    "word": "ADVOCATE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "savunmak, desteklemek",
+    "answer_tr": "SAVUNMAK",
+    "synonyms": ["support", "promote", "champion"],
+    "example_sentence": "Environmental economists _____ carbon pricing to curb industrial emissions."
+  },
+  {
+    "id": "int_005",
+    "word": "ALLOCATE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "ayırmak, tahsis etmek",
+    "answer_tr": "AYIRMAK",
+    "synonyms": ["assign", "distribute", "allot"],
+    "example_sentence": "The ministry decided to _____ additional funds to rural primary schools."
+  },
+  {
+    "id": "int_006",
+    "word": "AMBIGUOUS",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "belirsiz, muğlak",
+    "answer_tr": "BELİRSİZ",
+    "synonyms": ["unclear", "vague", "equivocal"],
+    "example_sentence": "The contract contained _____ clauses that led to a legal disagreement."
+  },
+  {
+    "id": "int_007",
+    "word": "COHERENT",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "tutarlı, mantıklı",
+    "answer_tr": "TUTARLI",
+    "synonyms": ["logical", "consistent", "unified"],
+    "example_sentence": "A strong academic essay requires a _____ argument supported by evidence."
+  },
+  {
+    "id": "int_008",
+    "word": "COMPILE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "derlemek, toplamak",
+    "answer_tr": "DERLEMEK",
+    "synonyms": ["assemble", "gather", "collect"],
+    "example_sentence": "Historians spent five years trying to _____ the scattered archival records."
+  },
+  {
+    "id": "int_009",
+    "word": "COMPRISE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "kapsamak, içermek",
+    "answer_tr": "KAPSAMAK",
+    "synonyms": ["include", "contain", "encompass"],
+    "example_sentence": "The coastal reserve will _____ wetlands, dunes, and forested hills."
+  },
+  {
+    "id": "int_010",
+    "word": "CONCEIVE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "tasarlamak, kavramak",
+    "answer_tr": "TASARLAMAK",
+    "synonyms": ["devise", "imagine", "formulate"],
+    "example_sentence": "It is difficult to _____ how early navigators crossed oceans without compasses."
+  },
+  {
+    "id": "int_011",
+    "word": "CONSTRAIN",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "kısıtlamak, sınırlamak",
+    "answer_tr": "KISITLAMAK",
+    "synonyms": ["restrict", "limit", "curb"],
+    "example_sentence": "Tight budget ceilings often _____ the scope of long-term medical studies."
+  },
+  {
+    "id": "int_012",
+    "word": "CREDIBLE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "güvenilir, inandırıcı",
+    "answer_tr": "GÜVENİLİR",
+    "synonyms": ["reliable", "plausible", "trustworthy"],
+    "example_sentence": "Journalists must verify rumors with at least two _____ independent sources."
+  },
+  {
+    "id": "int_013",
+    "word": "DEPLETE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "tüketmek, boşaltmak",
+    "answer_tr": "BOŞALTMAK",
+    "synonyms": ["exhaust", "drain", "consume"],
+    "example_sentence": "Overfishing can rapidly _____ marine stocks beyond natural recovery levels."
+  },
+  {
+    "id": "int_014",
+    "word": "DIMINISH",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "eksiltmek, azaltmak",
+    "answer_tr": "EKSİLTMEK",
+    "synonyms": ["reduce", "lessen", "decline"],
+    "example_sentence": "Protective forest buffers help _____ the destructive force of coastal storms."
+  },
+  {
+    "id": "int_015",
+    "word": "DISTINCT",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "belirgin, ayrı, farklı",
+    "answer_tr": "BELİRGİN",
+    "synonyms": ["separate", "clear", "unique"],
+    "example_sentence": "Each highland valley has developed its own _____ linguistic dialect."
+  },
+  {
+    "id": "int_016",
+    "word": "ELIMINATE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "elemek, ortadan kaldırmak",
+    "answer_tr": "ELEMEK",
+    "synonyms": ["remove", "eradicate", "abolish"],
+    "example_sentence": "Global vaccination campaigns aim to _____ preventable infectious diseases."
+  },
+  {
+    "id": "int_017",
+    "word": "ENHANCE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "yükseltmek, geliştirmek",
+    "answer_tr": "YÜKSELTMEK",
+    "synonyms": ["improve", "boost", "elevate"],
+    "example_sentence": "Interactive visuals can greatly _____ student comprehension of complex topics."
+  },
+  {
+    "id": "int_018",
+    "word": "EXPLICIT",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "açık, net, belirgin",
+    "answer_tr": "AÇIKÇA",
+    "synonyms": ["clear", "direct", "unambiguous"],
+    "example_sentence": "The safety manual provides _____ instructions for handling chemical spills."
+  },
+  {
+    "id": "int_019",
+    "word": "FEASIBLE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "makul, uygulanabilir",
+    "answer_tr": "ELVERİŞLİ",
+    "synonyms": ["viable", "practical", "workable"],
+    "example_sentence": "Engineers evaluated whether a submerged tunnel was economically _____."
+  },
+  {
+    "id": "int_020",
+    "word": "FOSTER",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "beslemek, teşvik etmek",
+    "answer_tr": "BESLEMEK",
+    "synonyms": ["encourage", "promote", "nurture"],
+    "example_sentence": "Open-source communities _____ rapid innovation through shared knowledge."
+  },
+  {
+    "id": "int_021",
+    "word": "IMPLICIT",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "örtük, ima edilen",
+    "answer_tr": "ÖRTÜK",
+    "synonyms": ["implied", "unspoken", "tacit"],
+    "example_sentence": "There was an _____ agreement among committee members to postpone the vote."
+  },
+  {
+    "id": "int_022",
+    "word": "INDUCE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "uyarmak, tetiklemek",
+    "answer_tr": "UYARMAK",
+    "synonyms": ["trigger", "prompt", "provoke"],
+    "example_sentence": "Certain medications may _____ drowsiness and should not be taken before driving."
+  },
+  {
+    "id": "int_023",
+    "word": "INTEGRATE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "birleştirmek, bütünleştirmek",
+    "answer_tr": "BİRLEŞTİRME",
+    "synonyms": ["combine", "merge", "unify"],
+    "example_sentence": "Modern hospitals strive to _____ digital records across all departments."
+  },
+  {
+    "id": "int_024",
+    "word": "NOTABLE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "önemli, kayda değer",
+    "answer_tr": "ÖNEMLİ",
+    "synonyms": ["remarkable", "significant", "prominent"],
+    "example_sentence": "There has been a _____ rise in urban cycling since bike lanes were built."
+  },
+  {
+    "id": "int_025",
+    "word": "OBSCURE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "karanlık, az bilinen",
+    "answer_tr": "MUĞLAK",
+    "synonyms": ["unclear", "hidden", "unknown"],
+    "example_sentence": "The origins of the medieval manuscript remain largely _____ to scholars."
+  },
+  {
+    "id": "int_026",
+    "word": "PERSIST",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "sürmek, diretmek",
+    "answer_tr": "SÜRMEK",
+    "synonyms": ["continue", "endure", "prevail"],
+    "example_sentence": "If symptoms _____ for more than a week, consult a specialist immediately."
+  },
+  {
+    "id": "int_027",
+    "word": "PREVALENT",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "yaygın, hakim",
+    "answer_tr": "YAYGIN",
+    "synonyms": ["widespread", "common", "pervasive"],
+    "example_sentence": "Vitamin D deficiency is particularly _____ during long northern winters."
+  },
+  {
+    "id": "int_028",
+    "word": "REFUTE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "çürütmek, yalanlamak",
+    "answer_tr": "ÇÜRÜTMEK",
+    "synonyms": ["disprove", "rebut", "invalidate"],
+    "example_sentence": "New fossil discoveries helped _____ earlier assumptions about human migration."
+  },
+  {
+    "id": "int_029",
+    "word": "SCARCE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "nadir, kıt",
+    "answer_tr": "NADİR",
+    "synonyms": ["rare", "limited", "insufficient"],
+    "example_sentence": "Fresh groundwater has become increasingly _____ in drought-stricken regions."
+  },
+  {
+    "id": "int_030",
+    "word": "SUSTAIN",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "dayanmak, sürdürmek",
+    "answer_tr": "DAYANMAK",
+    "synonyms": ["maintain", "uphold", "preserve"],
+    "example_sentence": "Healthy coral reefs _____ thousands of interdependent marine species."
+  },
+  {
+    "id": "int_031",
+    "word": "TANGIBLE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "somut, elle tutulur",
+    "answer_tr": "SOMUT",
+    "synonyms": ["concrete", "palpable", "real"],
+    "example_sentence": "Voters expect _____ improvements in public transportation within two years."
+  },
+  {
+    "id": "int_032",
+    "word": "TRIGGER",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "tetiklemek, başlatmak",
+    "answer_tr": "TETİKLEMEK",
+    "synonyms": ["spark", "initiate", "provoke"],
+    "example_sentence": "Sudden interest rate hikes can _____ volatility in emerging financial markets."
+  },
+  {
+    "id": "int_033",
+    "word": "ABANDON",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "bırakmak, terk etmek",
+    "answer_tr": "BIRAKMAK",
+    "synonyms": ["desert", "forsake", "leave"],
+    "example_sentence": "Villagers were forced to _____ their homes after the river flooded."
+  },
+  {
+    "id": "int_034",
+    "word": "ABOLISH",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "lağvetmek, yürürlükten kaldırmak",
+    "answer_tr": "FESHETMEK",
+    "synonyms": ["repeal", "end", "annul"],
+    "example_sentence": "Parliament voted to _____ outdated tariffs on medical equipment."
+  },
+  {
+    "id": "int_035",
+    "word": "ACCUMULATE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "birikmek, yığılmak",
+    "answer_tr": "BİRİKMEK",
+    "synonyms": ["amass", "gather", "collect"],
+    "example_sentence": "Heavy metals tend to _____ in the tissues of predatory fish."
+  },
+  {
+    "id": "int_036",
+    "word": "ADVERSE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "olumsuz, ters",
+    "answer_tr": "OLUMSUZ",
+    "synonyms": ["unfavorable", "harmful", "negative"],
+    "example_sentence": "The medication was withdrawn after causing _____ cardiovascular reactions."
+  },
+  {
+    "id": "int_037",
+    "word": "ANTICIPATE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "beklemek, ummak",
+    "answer_tr": "BEKLEMEK",
+    "synonyms": ["expect", "foresee", "predict"],
+    "example_sentence": "Economists _____ moderate inflation throughout the coming fiscal year."
+  },
+  {
+    "id": "int_038",
+    "word": "APPARENT",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "aşikar, açık, bariz",
+    "answer_tr": "BARİZ",
+    "synonyms": ["obvious", "evident", "clear"],
+    "example_sentence": "It soon became _____ that the old dam could not hold spring runoff."
+  },
+  {
+    "id": "int_039",
+    "word": "ARBITRARY",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "keyfi, rastgele",
+    "answer_tr": "KEYFİ",
+    "synonyms": ["random", "capricious", "unreasoned"],
+    "example_sentence": "Border lines drawn in colonial treaties were often entirely _____."
+  },
+  {
+    "id": "int_040",
+    "word": "CHRONIC",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "süregen, kronik",
+    "answer_tr": "SÜREGEN",
+    "synonyms": ["persistent", "long-term", "ongoing"],
+    "example_sentence": "Lifestyle changes are essential for managing _____ metabolic diseases."
+  },
+  {
+    "id": "int_041",
+    "word": "COINCIDE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "çakışmak, örtüşmek",
+    "answer_tr": "ÇAKIŞMAK",
+    "synonyms": ["overlap", "concur", "align"],
+    "example_sentence": "The peak of the flu season happened to _____ with extreme winter cold."
+  },
+  {
+    "id": "int_042",
+    "word": "COMPEL",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "zorlamak, mecbur bırakmak",
+    "answer_tr": "ZORLAMAK",
+    "synonyms": ["force", "oblige", "coerce"],
+    "example_sentence": "Rising fuel prices may _____ commuters to switch to electric rail."
+  },
+  {
+    "id": "int_043",
+    "word": "CONTAGIOUS",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "bulaşıcı, salgın",
+    "answer_tr": "BULAŞICI",
+    "synonyms": ["infectious", "transmissible", "catching"],
+    "example_sentence": "Measles remains one of the most _____ viral diseases known to medicine."
+  },
+  {
+    "id": "int_044",
+    "word": "CURB",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "dizginlemek, frenlemek",
+    "answer_tr": "FRENLEMEK",
+    "synonyms": ["restrain", "check", "limit"],
+    "example_sentence": "Cities are introducing low-emission zones to _____ vehicle exhaust."
+  },
+  {
+    "id": "int_045",
+    "word": "DEFICIT",
+    "level": "intermediate",
+    "pos": "noun",
+    "meaning_tr": "açık, eksiklik",
+    "answer_tr": "EKSİKLİK",
+    "synonyms": ["shortfall", "shortage", "lack"],
+    "example_sentence": "The country narrowed its trade _____ by boosting technology exports."
+  },
+  {
+    "id": "int_046",
+    "word": "DELIBERATE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "kasıtlı, bilinçli",
+    "answer_tr": "KASITLI",
+    "synonyms": ["intentional", "planned", "purposeful"],
+    "example_sentence": "Investigators determined the forest fire was a _____ act of arson."
+  },
+  {
+    "id": "int_047",
+    "word": "DISRUPT",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "aksatmak, bozmak",
+    "answer_tr": "AKSATMAK",
+    "synonyms": ["interrupt", "disturb", "upset"],
+    "example_sentence": "Port strikes can severely _____ international pharmaceutical supply chains."
+  },
+  {
+    "id": "int_048",
+    "word": "DIVERSE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "çeşitli, farklı",
+    "answer_tr": "ÇEŞİTLİ",
+    "synonyms": ["varied", "assorted", "multifaceted"],
+    "example_sentence": "Tropical rainforests shelter an extraordinarily _____ array of insects."
+  },
+  {
+    "id": "int_049",
+    "word": "EMERGE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "belirmek, ortaya çıkmak",
+    "answer_tr": "BELİRMEK",
+    "synonyms": ["appear", "surface", "arise"],
+    "example_sentence": "New antibiotic-resistant bacteria continue to _____ in hospital wards."
+  },
+  {
+    "id": "int_050",
+    "word": "ENDURE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "katlanmak, dayanmak",
+    "answer_tr": "KATLANMAK",
+    "synonyms": ["tolerate", "withstand", "bear"],
+    "example_sentence": "Alpine plants must _____ freezing winds and thin mountain soil."
+  },
+  {
+    "id": "int_051",
+    "word": "EVOLVE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "evrilmek, gelişmek",
+    "answer_tr": "EVRİLMEK",
+    "synonyms": ["develop", "progress", "transform"],
+    "example_sentence": "Languages constantly _____ as speakers borrow words from new technologies."
+  },
+  {
+    "id": "int_052",
+    "word": "EXCEED",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "aşmak, geçmek",
+    "answer_tr": "AŞMAK",
+    "synonyms": ["surpass", "outstrip", "top"],
+    "example_sentence": "Summer temperatures in the valley frequently _____ forty degrees Celsius."
+  },
+  {
+    "id": "int_053",
+    "word": "EXPLOIT",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "sömürmek, yararlanmak",
+    "answer_tr": "SÖMÜRMEK",
+    "synonyms": ["utilize", "abuse", "harness"],
+    "example_sentence": "Unregulated mining firms often _____ fragile ecosystems for quick profit."
+  },
+  {
+    "id": "int_054",
+    "word": "FRAGILE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "kırılgan, hassas",
+    "answer_tr": "KIRILGAN",
+    "synonyms": ["delicate", "brittle", "vulnerable"],
+    "example_sentence": "Arctic tundra is a remarkably _____ environment sensitive to warming."
+  },
+  {
+    "id": "int_055",
+    "word": "HAZARD",
+    "level": "intermediate",
+    "pos": "noun",
+    "meaning_tr": "tehlike, risk",
+    "answer_tr": "TEHLİKE",
+    "synonyms": ["danger", "peril", "risk"],
+    "example_sentence": "Unmarked chemical barrels pose a serious environmental _____."
+  },
+  {
+    "id": "int_056",
+    "word": "IMMENSE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "muazzam, devasa",
+    "answer_tr": "MUAZZAM",
+    "synonyms": ["vast", "enormous", "huge"],
+    "example_sentence": "Constructing the transcontinental railway required _____ financial investment."
+  },
+  {
+    "id": "int_057",
+    "word": "INEVITABLE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "kaçınılmaz, zorunlu",
+    "answer_tr": "KAÇINILMAZ",
+    "synonyms": ["unavoidable", "inescapable", "certain"],
+    "example_sentence": "Demographic aging has made pension reform virtually _____ across Europe."
+  },
+  {
+    "id": "int_058",
+    "word": "MUTUAL",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "karşılıklı, müşterek",
+    "answer_tr": "KARŞILIKLI",
+    "synonyms": ["reciprocal", "shared", "joint"],
+    "example_sentence": "The two universities signed a treaty based on _____ academic benefit."
+  },
+  {
+    "id": "int_059",
+    "word": "PROHIBIT",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "yasaklamak, men etmek",
+    "answer_tr": "YASAKLAMAK",
+    "synonyms": ["ban", "forbid", "bar"],
+    "example_sentence": "New municipal regulations _____ single-use plastic bags in supermarkets."
+  },
+  {
+    "id": "int_060",
+    "word": "VULNERABLE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "savunmasız, hassas",
+    "answer_tr": "SAVUNMASIZ",
+    "synonyms": ["susceptible", "exposed", "defenseless"],
+    "example_sentence": "Low-lying coastal settlements are highly _____ to rising sea levels."
+  },
+  {
+    "id": "int_061",
+    "word": "ACCESSIBLE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "erişilebilir, ulaşılabilir",
+    "answer_tr": "ULAŞILIR",
+    "synonyms": ["reachable", "available", "obtainable"],
+    "example_sentence": "Open educational platforms make university lectures _____ to everyone."
+  },
+  {
+    "id": "int_062",
+    "word": "ACCURATE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "doğru, isabetli, kesin",
+    "answer_tr": "İSABETLİ",
+    "synonyms": ["precise", "exact", "correct"],
+    "example_sentence": "Atomic clocks provide extraordinarily _____ timekeeping for GPS."
+  },
+  {
+    "id": "int_063",
+    "word": "ASSERT",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "savlamak, kesin söylemek",
+    "answer_tr": "SAVLAMAK",
+    "synonyms": ["declare", "claim", "maintain"],
+    "example_sentence": "Several economists _____ that automation will reshape service industries."
+  },
+  {
+    "id": "int_064",
+    "word": "BIAS",
+    "level": "intermediate",
+    "pos": "noun",
+    "meaning_tr": "önyargı, yanlılık",
+    "answer_tr": "ÖNYARGI",
+    "synonyms": ["prejudice", "partiality", "slant"],
+    "example_sentence": "Double-blind trials are designed to eliminate researcher _____."
+  },
+  {
+    "id": "int_065",
+    "word": "CAPABLE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "yetenekli, muktedir",
+    "answer_tr": "YETENEKLİ",
+    "synonyms": ["able", "competent", "skilled"],
+    "example_sentence": "Modern telescopes are _____ of detecting planets around distant stars."
+  },
+  {
+    "id": "int_066",
+    "word": "CEASE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "durmak, sona ermek",
+    "answer_tr": "DURMAK",
+    "synonyms": ["stop", "halt", "terminate"],
+    "example_sentence": "Industrial logging must _____ if primary rainforests are to recover."
+  },
+  {
+    "id": "int_067",
+    "word": "CLARIFY",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "netleştirmek, açıklığa kavuşturmak",
+    "answer_tr": "NETLEŞTİR",
+    "synonyms": ["explain", "elucidate", "define"],
+    "example_sentence": "The ministry issued a statement to _____ the new customs rules."
+  },
+  {
+    "id": "int_068",
+    "word": "COLLAPSE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "çökmek, yıkılmak",
+    "answer_tr": "ÇÖKMEK",
+    "synonyms": ["crumble", "fail", "cave in"],
+    "example_sentence": "Without structural reinforcement, the centuries-old arch could _____."
+  },
+  {
+    "id": "int_069",
+    "word": "COMPETE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "yarışmak, rekabet etmek",
+    "answer_tr": "YARIŞMAK",
+    "synonyms": ["contend", "rival", "vie"],
+    "example_sentence": "Invasive weeds aggressively _____ with native plants for sunlight."
+  },
+  {
+    "id": "int_070",
+    "word": "CONSENT",
+    "level": "intermediate",
+    "pos": "noun",
+    "meaning_tr": "rıza, onay",
+    "answer_tr": "RIZA",
+    "synonyms": ["approval", "permission", "agreement"],
+    "example_sentence": "Written informed _____ is mandatory before any clinical trial begins."
+  },
+  {
+    "id": "int_071",
+    "word": "CONVERT",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "dönüştürmek, çevirmek",
+    "answer_tr": "DÖNÜŞTÜR",
+    "synonyms": ["transform", "change", "adapt"],
+    "example_sentence": "Photovoltaic cells _____ sunlight directly into electrical current."
+  },
+  {
+    "id": "int_072",
+    "word": "DECAY",
+    "level": "intermediate",
+    "pos": "noun",
+    "meaning_tr": "çürüme, bozulma",
+    "answer_tr": "ÇÜRÜME",
+    "synonyms": ["decomposition", "rot", "deterioration"],
+    "example_sentence": "Radioactive _____ allows geologists to date ancient volcanic rocks."
+  },
+  {
+    "id": "int_073",
+    "word": "DEDUCE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "çıkarsamak, sonuç çıkarmak",
+    "answer_tr": "ÇIKARSAMAK",
+    "synonyms": ["infer", "conclude", "reason"],
+    "example_sentence": "From skeletal remains, anthropologists can _____ ancient dietary habits."
+  },
+  {
+    "id": "int_074",
+    "word": "DENY",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "yadsımak, inkar etmek",
+    "answer_tr": "YADSIMAK",
+    "synonyms": ["reject", "refute", "dispute"],
+    "example_sentence": "Few climate scientists _____ the link between carbon emissions and warming."
+  },
+  {
+    "id": "int_075",
+    "word": "DEPRIVE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "yoksun bırakmak, mahrum etmek",
+    "answer_tr": "YOKSUN",
+    "synonyms": ["strip", "rob", "deny"],
+    "example_sentence": "Damming upstream rivers can _____ downstream deltas of fertile silt."
+  },
+  {
+    "id": "int_076",
+    "word": "DOMINANT",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "baskın, egemen, hakim",
+    "answer_tr": "BASKIN",
+    "synonyms": ["prevailing", "leading", "chief"],
+    "example_sentence": "English has become the _____ language of international scientific publishing."
+  },
+  {
+    "id": "int_077",
+    "word": "ENFORCE",
+    "level": "intermediate",
+    "pos": "verb",
+    "meaning_tr": "dayatmak, yürürlüğe koymak",
+    "answer_tr": "DAYATMAK",
+    "synonyms": ["impose", "apply", "uphold"],
+    "example_sentence": "Maritime patrols strictly _____ seasonal fishing bans in protected bays."
+  },
+  {
+    "id": "int_078",
+    "word": "ETHICAL",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "ahlaki, etik",
+    "answer_tr": "AHLAKİ",
+    "synonyms": ["moral", "principled", "righteous"],
+    "example_sentence": "Autonomous vehicles raise complex _____ questions for lawmakers."
+  },
+  {
+    "id": "int_079",
+    "word": "GENUINE",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "gerçek, hakiki, samimi",
+    "answer_tr": "HAKİKİ",
+    "synonyms": ["authentic", "real", "sincere"],
+    "example_sentence": "Curators used pigment analysis to prove the painting was _____."
+  },
+  {
+    "id": "int_080",
+    "word": "PROMINENT",
+    "level": "intermediate",
+    "pos": "adjective",
+    "meaning_tr": "seçkin, önde gelen, belirgin",
+    "answer_tr": "SEÇKİN",
+    "synonyms": ["notable", "eminent", "leading"],
+    "example_sentence": "Several _____ neuroscientists spoke at the international brain symposium."
+  }
+]

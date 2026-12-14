@@ -1,0 +1,802 @@
+[
+  {
+    "id": "adv_001",
+    "word": "MITIGATE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "hafifletmek, etkisini azaltmak",
+    "answer_tr": "HAFİFLETMEK",
+    "synonyms": ["alleviate", "lessen", "diminish"],
+    "example_sentence": "Governments introduced strict policies to _____ the economic fallout of the crisis."
+  },
+  {
+    "id": "adv_002",
+    "word": "UBIQUITOUS",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "her yerde bulunan, yaygın",
+    "answer_tr": "HERYERDE",
+    "synonyms": ["omnipresent", "pervasive", "universal"],
+    "example_sentence": "Smartphones have become _____ in modern urban life, transforming daily communication."
+  },
+  {
+    "id": "adv_003",
+    "word": "ALLEVIATE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "dindirmek, hafifletmek",
+    "answer_tr": "DİNDİRMEK",
+    "synonyms": ["ease", "relieve", "mitigate"],
+    "example_sentence": "Targeted subsidies were introduced to _____ poverty in rural provinces."
+  },
+  {
+    "id": "adv_004",
+    "word": "BOLSTER",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "pekiştirmek, güçlendirmek",
+    "answer_tr": "PEKİŞTİRMEK",
+    "synonyms": ["strengthen", "reinforce", "buttress"],
+    "example_sentence": "Central banks adjusted reserves to _____ investor confidence during the downturn."
+  },
+  {
+    "id": "adv_005",
+    "word": "CATALYST",
+    "level": "advanced",
+    "pos": "noun",
+    "meaning_tr": "katalizör, hızlandırıcı etken",
+    "answer_tr": "KATALİZÖR",
+    "synonyms": ["stimulus", "spark", "impetus"],
+    "example_sentence": "The invention of the printing press acted as a _____ for scientific literacy."
+  },
+  {
+    "id": "adv_006",
+    "word": "CLANDESTINE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "gizli, el altından yürütülen",
+    "answer_tr": "GİZLİ",
+    "synonyms": ["covert", "secret", "furtive"],
+    "example_sentence": "Investigators uncovered a _____ network smuggling rare antiquities abroad."
+  },
+  {
+    "id": "adv_007",
+    "word": "CORROBORATE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "doğrulamak, teyit etmek",
+    "answer_tr": "DOĞRULAMAK",
+    "synonyms": ["confirm", "substantiate", "verify"],
+    "example_sentence": "Independent laboratory tests failed to _____ the initial clinical claims."
+  },
+  {
+    "id": "adv_008",
+    "word": "DETRIMENTAL",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "zararlı, olumsuz",
+    "answer_tr": "ZARARLI",
+    "synonyms": ["harmful", "damaging", "adverse"],
+    "example_sentence": "Chronic air pollution has a _____ effect on children's lung development."
+  },
+  {
+    "id": "adv_009",
+    "word": "DISPARITY",
+    "level": "advanced",
+    "pos": "noun",
+    "meaning_tr": "eşitsizlik, büyük fark",
+    "answer_tr": "EŞİTSİZLİK",
+    "synonyms": ["gap", "inequality", "imbalance"],
+    "example_sentence": "The report highlighted a widening _____ in healthcare access between regions."
+  },
+  {
+    "id": "adv_010",
+    "word": "ELUSIVE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "ele avuca sığmaz, zor yakalanan",
+    "answer_tr": "KAYGAN",
+    "synonyms": ["evasive", "fleeting", "intangible"],
+    "example_sentence": "A lasting diplomatic consensus has remained _____ despite months of talks."
+  },
+  {
+    "id": "adv_011",
+    "word": "EPHEMERAL",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "geçici, kısa ömürlü",
+    "answer_tr": "GEÇİCİ",
+    "synonyms": ["transient", "fleeting", "short-lived"],
+    "example_sentence": "Viral social media trends are notoriously _____, fading within days."
+  },
+  {
+    "id": "adv_012",
+    "word": "ERADICATE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "yok etmek, kökünü kazımak",
+    "answer_tr": "KAZIMAK",
+    "synonyms": ["eliminate", "wipe out", "exterminate"],
+    "example_sentence": "Coordinated medical efforts successfully helped _____ smallpox worldwide."
+  },
+  {
+    "id": "adv_013",
+    "word": "EXACERBATE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "azdırıcı şekilde kötüleştirmek",
+    "answer_tr": "KÖTÜLEŞTİR",
+    "synonyms": ["worsen", "aggravate", "intensify"],
+    "example_sentence": "Unplanned urban sprawl tends to _____ seasonal flooding in coastal cities."
+  },
+  {
+    "id": "adv_014",
+    "word": "FRUGALITY",
+    "level": "advanced",
+    "pos": "noun",
+    "meaning_tr": "tutumluluk, iktisatlılık",
+    "answer_tr": "TUTUMLULUK",
+    "synonyms": ["thrift", "economy", "prudence"],
+    "example_sentence": "Economic hardship fostered a culture of _____ among young households."
+  },
+  {
+    "id": "adv_015",
+    "word": "HAMPER",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "engellemek, sekteye uğratmak",
+    "answer_tr": "ENGELLEMEK",
+    "synonyms": ["hinder", "impede", "obstruct"],
+    "example_sentence": "Severe winter storms continued to _____ rescue operations in the mountains."
+  },
+  {
+    "id": "adv_016",
+    "word": "IMPEDE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "geciktirmek, önünü kesmek",
+    "answer_tr": "GECİKTİRMEK",
+    "synonyms": ["obstruct", "hamper", "hinder"],
+    "example_sentence": "Excessive bureaucratic red tape can _____ the growth of small startups."
+  },
+  {
+    "id": "adv_017",
+    "word": "INHERENT",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "içkin, doğasında olan",
+    "answer_tr": "İÇKİN",
+    "synonyms": ["intrinsic", "innate", "built-in"],
+    "example_sentence": "Every surgical procedure carries an _____ degree of clinical risk."
+  },
+  {
+    "id": "adv_018",
+    "word": "LUCRATIVE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "kazançlı, karlı",
+    "answer_tr": "KAZANÇLI",
+    "synonyms": ["profitable", "remunerative", "rewarding"],
+    "example_sentence": "Pharmaceutical patents have become an exceptionally _____ sector globally."
+  },
+  {
+    "id": "adv_019",
+    "word": "METICULOUS",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "titiz, çok özenli",
+    "answer_tr": "TİTİZ",
+    "synonyms": ["thorough", "scrupulous", "precise"],
+    "example_sentence": "Restoring the ancient fresco required _____ attention to pigment chemistry."
+  },
+  {
+    "id": "adv_020",
+    "word": "OBSOLETE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "eskimiş, modası geçmiş",
+    "answer_tr": "ESKİMİŞ",
+    "synonyms": ["outdated", "antiquated", "archaic"],
+    "example_sentence": "Rapid advances in cloud storage rendered physical optical discs largely _____."
+  },
+  {
+    "id": "adv_021",
+    "word": "PARADIGM",
+    "level": "advanced",
+    "pos": "noun",
+    "meaning_tr": "paradigma, egemen model",
+    "answer_tr": "PARADİGMA",
+    "synonyms": ["model", "framework", "pattern"],
+    "example_sentence": "Quantum mechanics introduced a radically new _____ in theoretical physics."
+  },
+  {
+    "id": "adv_022",
+    "word": "PERVASIVE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "yayılıcı, her tarafa nüfuz eden",
+    "answer_tr": "YAYILICI",
+    "synonyms": ["widespread", "ubiquitous", "prevalent"],
+    "example_sentence": "Microplastics have become a _____ contaminant in deep ocean sediments."
+  },
+  {
+    "id": "adv_023",
+    "word": "PLAUSIBLE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "makul, akla yatkın",
+    "answer_tr": "MAKUL",
+    "synonyms": ["credible", "reasonable", "believable"],
+    "example_sentence": "The geologist proposed a _____ explanation for the sudden lake drainage."
+  },
+  {
+    "id": "adv_024",
+    "word": "PRAGMATIC",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "gerçekçi, faydacı, pragmatik",
+    "answer_tr": "GERÇEKÇİ",
+    "synonyms": ["practical", "realistic", "sensible"],
+    "example_sentence": "Negotiators adopted a _____ strategy focused on achievable trade reforms."
+  },
+  {
+    "id": "adv_025",
+    "word": "PRECARIOUS",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "güvencesiz, istikrarsız, riskli",
+    "answer_tr": "GÜVENCESİZ",
+    "synonyms": ["unstable", "insecure", "perilous"],
+    "example_sentence": "Seasonal workers often face _____ employment conditions without benefits."
+  },
+  {
+    "id": "adv_026",
+    "word": "REDUNDANT",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "gereksiz, fazlalık",
+    "answer_tr": "GEREKSİZ",
+    "synonyms": ["superfluous", "unnecessary", "excess"],
+    "example_sentence": "Editors removed _____ paragraphs to make the policy brief more concise."
+  },
+  {
+    "id": "adv_027",
+    "word": "RESILIENT",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "dayanıklı, çabuk toparlanan",
+    "answer_tr": "DAYANIKLI",
+    "synonyms": ["adaptable", "robust", "tough"],
+    "example_sentence": "Diversified local economies proved far more _____ during global supply shocks."
+  },
+  {
+    "id": "adv_028",
+    "word": "SCRUTINIZE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "denetlemek, ince eleyip sık dokumak",
+    "answer_tr": "DENETLEMEK",
+    "synonyms": ["examine", "inspect", "audit"],
+    "example_sentence": "Auditors will _____ the quarterly financial statements for any irregularities."
+  },
+  {
+    "id": "adv_029",
+    "word": "SPORADIC",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "seyrek, düzensiz aralıklarla olan",
+    "answer_tr": "SEYREK",
+    "synonyms": ["occasional", "intermittent", "infrequent"],
+    "example_sentence": "Only _____ rainfall was recorded across the plateau throughout the summer."
+  },
+  {
+    "id": "adv_030",
+    "word": "STRINGENT",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "katı, sıkı, tavizsiz",
+    "answer_tr": "TAVİZSİZ",
+    "synonyms": ["strict", "rigorous", "severe"],
+    "example_sentence": "Aviation authorities enforce _____ inspection standards on commercial aircraft."
+  },
+  {
+    "id": "adv_031",
+    "word": "SUBTLE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "ince, belli belirsiz, hassas",
+    "answer_tr": "HASSAS",
+    "synonyms": ["delicate", "nuanced", "understated"],
+    "example_sentence": "Experienced clinicians can detect _____ early signs of neurological decline."
+  },
+  {
+    "id": "adv_032",
+    "word": "UNDERMINE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "baltalamak, zayıflatmak",
+    "answer_tr": "BALTALAMAK",
+    "synonyms": ["weaken", "sabotage", "erode"],
+    "example_sentence": "Persistent misinformation can severely _____ public trust in health institutions."
+  },
+  {
+    "id": "adv_033",
+    "word": "ABSTAIN",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "sakınmak, çekimser kalmak",
+    "answer_tr": "SAKINMAK",
+    "synonyms": ["refrain", "desist", "withhold"],
+    "example_sentence": "Several delegates chose to _____ from voting on the contentious resolution."
+  },
+  {
+    "id": "adv_034",
+    "word": "ACCLAIM",
+    "level": "advanced",
+    "pos": "noun",
+    "meaning_tr": "övgü, alkış, takdir",
+    "answer_tr": "TAKDİR",
+    "synonyms": ["praise", "applause", "recognition"],
+    "example_sentence": "The documentary won international _____ for its investigative rigor."
+  },
+  {
+    "id": "adv_035",
+    "word": "AGGRAVATE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "ağırlaştırmak, şiddetlendirmek",
+    "answer_tr": "AZDIRMAK",
+    "synonyms": ["worsen", "intensify", "exacerbate"],
+    "example_sentence": "High pollen levels can _____ respiratory symptoms in asthma patients."
+  },
+  {
+    "id": "adv_036",
+    "word": "AMELIORATE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "düzeltmek, ıslah etmek",
+    "answer_tr": "DÜZELTMEK",
+    "synonyms": ["improve", "better", "ease"],
+    "example_sentence": "Emergency food corridors were opened to _____ famine in the region."
+  },
+  {
+    "id": "adv_037",
+    "word": "ANOMALY",
+    "level": "advanced",
+    "pos": "noun",
+    "meaning_tr": "aykırılık, sapma, anormallik",
+    "answer_tr": "AYKIRILIK",
+    "synonyms": ["irregularity", "aberration", "deviation"],
+    "example_sentence": "Physicists investigated an unexpected thermal _____ in the sensor readings."
+  },
+  {
+    "id": "adv_038",
+    "word": "AUSTERE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "sade, sert, gösterişsiz",
+    "answer_tr": "SADE",
+    "synonyms": ["strict", "plain", "spartan"],
+    "example_sentence": "The ministry introduced an _____ fiscal budget to curb sovereign debt."
+  },
+  {
+    "id": "adv_039",
+    "word": "BENIGN",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "zararsız, iyi huylu",
+    "answer_tr": "ZARARSIZ",
+    "synonyms": ["harmless", "gentle", "mild"],
+    "example_sentence": "Biopsy results confirmed that the thyroid nodule was completely _____."
+  },
+  {
+    "id": "adv_040",
+    "word": "CANDID",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "samimi, açık sözlü, dürüst",
+    "answer_tr": "SAMİMİ",
+    "synonyms": ["frank", "honest", "outspoken"],
+    "example_sentence": "The committee appreciated her _____ assessment of the project delays."
+  },
+  {
+    "id": "adv_041",
+    "word": "COERCE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "baskılamak, zorla yaptırmak",
+    "answer_tr": "BASKILAMAK",
+    "synonyms": ["compel", "force", "pressure"],
+    "example_sentence": "Ethics boards forbid researchers from trying to _____ subjects into trials."
+  },
+  {
+    "id": "adv_042",
+    "word": "CONCISE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "özlü, kısa ve net",
+    "answer_tr": "ÖZLÜ",
+    "synonyms": ["brief", "succinct", "terse"],
+    "example_sentence": "Scientific abstracts must present key findings in a _____ manner."
+  },
+  {
+    "id": "adv_043",
+    "word": "CONDUCIVE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "uygun, elverişli, yardımcı",
+    "answer_tr": "UYGUN",
+    "synonyms": ["favorable", "helpful", "beneficial"],
+    "example_sentence": "Quiet, well-lit libraries are highly _____ to deep reading comprehension."
+  },
+  {
+    "id": "adv_044",
+    "word": "COPIOUS",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "bolca, çok miktarda",
+    "answer_tr": "BOLCA",
+    "synonyms": ["abundant", "plentiful", "profuse"],
+    "example_sentence": "Field biologists took _____ notes during the six-week expedition."
+  },
+  {
+    "id": "adv_045",
+    "word": "DEFER",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "ertelemek, sonraya bırakmak",
+    "answer_tr": "ERTELEMEK",
+    "synonyms": ["postpone", "delay", "adjourn"],
+    "example_sentence": "The central bank decided to _____ rate adjustments until autumn."
+  },
+  {
+    "id": "adv_046",
+    "word": "DILIGENT",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "çalışkan, gayretli",
+    "answer_tr": "ÇALIŞKAN",
+    "synonyms": ["industrious", "assiduous", "conscientious"],
+    "example_sentence": "Years of _____ archival research finally solved the historical mystery."
+  },
+  {
+    "id": "adv_047",
+    "word": "DIVERGENT",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "ayrışan, farklı yöne giden",
+    "answer_tr": "AYRIŞAN",
+    "synonyms": ["differing", "contrasting", "separate"],
+    "example_sentence": "Economists offered _____ forecasts regarding post-pandemic recovery."
+  },
+  {
+    "id": "adv_048",
+    "word": "DOGMATIC",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "bağnaz, dogmatik",
+    "answer_tr": "BAĞNAZ",
+    "synonyms": ["rigid", "inflexible", "opinionated"],
+    "example_sentence": "Scientific inquiry rejects _____ claims that cannot be tested empirically."
+  },
+  {
+    "id": "adv_049",
+    "word": "ENIGMA",
+    "level": "advanced",
+    "pos": "noun",
+    "meaning_tr": "muamma, gizem, bilmece",
+    "answer_tr": "MUAMMA",
+    "synonyms": ["mystery", "puzzle", "riddle"],
+    "example_sentence": "Dark energy remains one of the greatest _____s in modern cosmology."
+  },
+  {
+    "id": "adv_050",
+    "word": "EXEMPLARY",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "örnek, kusursuz",
+    "answer_tr": "ÖRNEK",
+    "synonyms": ["model", "admirable", "ideal"],
+    "example_sentence": "The municipality earned awards for its _____ waste recycling system."
+  },
+  {
+    "id": "adv_051",
+    "word": "FALLACY",
+    "level": "advanced",
+    "pos": "noun",
+    "meaning_tr": "yanılgı, safsata",
+    "answer_tr": "YANILGI",
+    "synonyms": ["misconception", "delusion", "error"],
+    "example_sentence": "Assuming that correlation implies causation is a classic logical _____."
+  },
+  {
+    "id": "adv_052",
+    "word": "FUTILE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "nafile, boşuna, sonuçsuz",
+    "answer_tr": "NAFİLE",
+    "synonyms": ["vain", "pointless", "fruitless"],
+    "example_sentence": "Without drainage canals, attempts to halt coastal erosion proved _____."
+  },
+  {
+    "id": "adv_053",
+    "word": "IMMINENT",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "yaklaşan, eli kulağında",
+    "answer_tr": "YAKLAŞAN",
+    "synonyms": ["impending", "forthcoming", "looming"],
+    "example_sentence": "Meteorologists warned coastal towns of an _____ tropical cyclone."
+  },
+  {
+    "id": "adv_054",
+    "word": "IMPARTIAL",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "tarafsız, yansız",
+    "answer_tr": "TARAFSIZ",
+    "synonyms": ["unbiased", "neutral", "objective"],
+    "example_sentence": "Peer review relies on _____ experts evaluating manuscripts anonymously."
+  },
+  {
+    "id": "adv_055",
+    "word": "INNOVATIVE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "yenilikçi, özgün",
+    "answer_tr": "YENİLİKÇİ",
+    "synonyms": ["inventive", "original", "pioneering"],
+    "example_sentence": "Engineers designed an _____ desalination membrane powered by sunlight."
+  },
+  {
+    "id": "adv_056",
+    "word": "LETHARGIC",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "uyuşuk, halsiz, bitkin",
+    "answer_tr": "UYUŞUK",
+    "synonyms": ["sluggish", "listless", "weary"],
+    "example_sentence": "Severe iron deficiency frequently leaves patients feeling _____."
+  },
+  {
+    "id": "adv_057",
+    "word": "NOVEL",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "özgün, yeni, alışılmadık",
+    "answer_tr": "ÖZGÜN",
+    "synonyms": ["new", "original", "fresh"],
+    "example_sentence": "Biochemists proposed a _____ enzyme pathway to break down plastics."
+  },
+  {
+    "id": "adv_058",
+    "word": "PRUDENT",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "tedbirli, ihtiyatlı, sağduyulu",
+    "answer_tr": "TEDBİRLİ",
+    "synonyms": ["cautious", "wise", "sensible"],
+    "example_sentence": "Maintaining emergency grain reserves is a _____ agricultural policy."
+  },
+  {
+    "id": "adv_059",
+    "word": "ROBUST",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "sağlam, güçlü, gürbüz",
+    "answer_tr": "SAĞLAM",
+    "synonyms": ["sturdy", "strong", "resilient"],
+    "example_sentence": "The vaccine triggered a _____ immune response across all age groups."
+  },
+  {
+    "id": "adv_060",
+    "word": "TENACIOUS",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "inatçı, azimli, kararlı",
+    "answer_tr": "AZİMLİ",
+    "synonyms": ["persistent", "determined", "resolute"],
+    "example_sentence": "Her _____ pursuit of archival letters uncovered a forgotten treaty."
+  },
+  {
+    "id": "adv_061",
+    "word": "ALTRUISTIC",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "özgecil, diğerkam, fedakar",
+    "answer_tr": "FEDAKAR",
+    "synonyms": ["selfless", "charitable", "philanthropic"],
+    "example_sentence": "Evolutionary biologists debate how _____ behavior emerges in social mammals."
+  },
+  {
+    "id": "adv_062",
+    "word": "AMBIVALENT",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "kararsız, ikircikli",
+    "answer_tr": "KARARSIZ",
+    "synonyms": ["uncertain", "conflicted", "hesitant"],
+    "example_sentence": "Many voters remained _____ about the proposed regional trade pact."
+  },
+  {
+    "id": "adv_063",
+    "word": "APATHY",
+    "level": "advanced",
+    "pos": "noun",
+    "meaning_tr": "kayıtsızlık, ilgisizlik",
+    "answer_tr": "KAYITSIZ",
+    "synonyms": ["indifference", "detachment", "passivity"],
+    "example_sentence": "Low voter turnout often signals widespread public _____ toward politics."
+  },
+  {
+    "id": "adv_064",
+    "word": "ARDUOUS",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "çetin, zahmetli, meşakkatli",
+    "answer_tr": "ZAHMETLİ",
+    "synonyms": ["strenuous", "grueling", "laborious"],
+    "example_sentence": "Crossing the frozen mountain pass proved to be an _____ undertaking."
+  },
+  {
+    "id": "adv_065",
+    "word": "ARTICULATE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "akıcı, düzgün konuşan",
+    "answer_tr": "AKICI",
+    "synonyms": ["eloquent", "fluent", "expressive"],
+    "example_sentence": "The diplomat delivered an _____ defense of multilateral climate treaties."
+  },
+  {
+    "id": "adv_066",
+    "word": "AUGMENT",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "çoğaltmak, artırmak",
+    "answer_tr": "ÇOĞALTMAK",
+    "synonyms": ["increase", "expand", "supplement"],
+    "example_sentence": "Desalination plants were built to _____ municipal freshwater supplies."
+  },
+  {
+    "id": "adv_067",
+    "word": "CAPRICIOUS",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "değişken, kaprisli, dengesiz",
+    "answer_tr": "DEĞİŞKEN",
+    "synonyms": ["fickle", "erratic", "unpredictable"],
+    "example_sentence": "Mountain weather is notoriously _____, shifting from sun to hail rapidly."
+  },
+  {
+    "id": "adv_068",
+    "word": "CIRCUMVENT",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "atlatmak, etrafından dolaşmak",
+    "answer_tr": "ATLATMAK",
+    "synonyms": ["bypass", "evade", "sidestep"],
+    "example_sentence": "Stricter audits were introduced to prevent firms from trying to _____ taxes."
+  },
+  {
+    "id": "adv_069",
+    "word": "COMPLACENT",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "rehavete kapılmış, kaygısız",
+    "answer_tr": "KAYGISIZ",
+    "synonyms": ["smug", "unconcerned", "self-satisfied"],
+    "example_sentence": "Health authorities warned hospitals not to become _____ after cases fell."
+  },
+  {
+    "id": "adv_070",
+    "word": "CONJECTURE",
+    "level": "advanced",
+    "pos": "noun",
+    "meaning_tr": "varsayım, tahmin, sanı",
+    "answer_tr": "VARSAYIM",
+    "synonyms": ["speculation", "guess", "surmise"],
+    "example_sentence": "Without fossil evidence, theories about dinosaur coloration remained _____."
+  },
+  {
+    "id": "adv_071",
+    "word": "CORROSIVE",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "aşındırıcı, yakıcı",
+    "answer_tr": "AŞINDIRICI",
+    "synonyms": ["caustic", "erosive", "destructive"],
+    "example_sentence": "Acid rain has a _____ impact on historic limestone monuments."
+  },
+  {
+    "id": "adv_072",
+    "word": "CULMINATE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "sonuçlanmak, doruğa ulaşmak",
+    "answer_tr": "DORUK",
+    "synonyms": ["climax", "conclude", "peak"],
+    "example_sentence": "Months of diplomatic talks will _____ in a binding maritime agreement."
+  },
+  {
+    "id": "adv_073",
+    "word": "DAUNTING",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "göz korkutucu, ürkütücü",
+    "answer_tr": "ÜRKÜTÜCÜ",
+    "synonyms": ["intimidating", "formidable", "challenging"],
+    "example_sentence": "Decarbonizing heavy steel production remains a _____ engineering challenge."
+  },
+  {
+    "id": "adv_074",
+    "word": "DISSEMINATE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "yaymak, dağıtmak",
+    "answer_tr": "YAYMAK",
+    "synonyms": ["spread", "distribute", "circulate"],
+    "example_sentence": "Open-access journals help _____ medical discoveries across developing nations."
+  },
+  {
+    "id": "adv_075",
+    "word": "ECLECTIC",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "seçmeci, çok yönlü, eklektik",
+    "answer_tr": "SEÇMECİ",
+    "synonyms": ["diverse", "varied", "broad"],
+    "example_sentence": "The museum houses an _____ collection spanning Roman glass to modern prints."
+  },
+  {
+    "id": "adv_076",
+    "word": "ELUCIDATE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "aydınlatmak, açıklamak",
+    "answer_tr": "AYDINLAT",
+    "synonyms": ["clarify", "explain", "illuminate"],
+    "example_sentence": "Genetic sequencing helped _____ the evolutionary origins of domestic wheat."
+  },
+  {
+    "id": "adv_077",
+    "word": "EXONERATE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "aklamak, temize çıkarmak",
+    "answer_tr": "AKLAMAK",
+    "synonyms": ["acquit", "absolve", "clear"],
+    "example_sentence": "Forensic DNA testing helped _____ several wrongly convicted individuals."
+  },
+  {
+    "id": "adv_078",
+    "word": "INCREDULOUS",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "kuşkucu, inanmayan",
+    "answer_tr": "KUŞKUCU",
+    "synonyms": ["skeptical", "disbelieving", "doubtful"],
+    "example_sentence": "Reviewers were initially _____ when the lab reported room-temperature data."
+  },
+  {
+    "id": "adv_079",
+    "word": "OMINOUS",
+    "level": "advanced",
+    "pos": "adjective",
+    "meaning_tr": "uğursuz, tehditkar, korkutucu",
+    "answer_tr": "UĞURSUZ",
+    "synonyms": ["menacing", "foreboding", "threatening"],
+    "example_sentence": "Rapidly retreating Antarctic ice shelves send an _____ climate signal."
+  },
+  {
+    "id": "adv_080",
+    "word": "VINDICATE",
+    "level": "advanced",
+    "pos": "verb",
+    "meaning_tr": "haklı çıkarmak, doğrulamak",
+    "answer_tr": "HAKLILIK",
+    "synonyms": ["justify", "validate", "confirm"],
+    "example_sentence": "New satellite observations finally helped _____ the astronomer's prediction."
+  }
+]
