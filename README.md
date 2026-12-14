@@ -2,9 +2,15 @@
 
 YDS (Yabancı Dil Bilgisi Seviye Tespit Sınavı) adayları için akademik kelime hazinesini kalıcı hale getiren, bağlaç/edat ve çeviri eleme refleksini geliştiren, **%100 çevrimdışı (offline-first)**, reklamsız ve açık kaynak uygulama.
 
-- **iPhone / Web (Kurulumsuz PWA):** [https://osmsaay101-debug.github.io/yds-pratik/](https://osmsaay101-debug.github.io/yds-pratik/)
-  *(iPhone Safari'de aç → Paylaş → **Ana Ekrana Ekle** diyerek tam ekran uygulama gibi kullanabilirsin.)*
-- **Android (APK):** `eas build -p android --profile preview` ile doğrudan `.apk` üretilip GitHub Releases üzerinden kurulabilir.
+## Hemen Kullan / Telefona Kur (Android, iPhone & Bilgisayar)
+
+👉 **Canlı Uygulama (Tek Link — Tüm Cihazlar):** [https://osmsaay101-debug.github.io/yds-pratik/](https://osmsaay101-debug.github.io/yds-pratik/)
+
+- **Android (Chrome):** Linki aç → sağ üst **⋮** menüsü → **Uygulamayı yükle / Ana ekrana ekle**.
+- **iPhone (Safari):** Linki aç → alttaki **Paylaş** butonu → **Ana Ekrana Ekle**.
+- **Bilgisayar:** Linki tarayıcıda açıp doğrudan kullanabilirsin.
+
+*(Geliştiriciler için isteğe bağlı Android `.apk` derleme komutları aşağıdadır.)*
 
 ---
 
